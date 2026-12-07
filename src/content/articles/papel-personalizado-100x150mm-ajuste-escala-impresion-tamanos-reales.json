@@ -4,141 +4,111 @@
   "path": "/configuracion-shopify-amazon-y-couriers/papel-personalizado-100x150mm-ajuste-escala-impresion-tamanos-reales/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "papel personalizado 100x150mm ajuste escala impresion tamanos reales",
   "title": "Crear Tamaño Personalizado 100×150 mm Conservando Escala Real sin Deformar Barras",
-  "seoTitle": "Crear Tamaño Personalizado 100×150 mm Conservando Escala Real sin Deformar Barras | DespachoListo.com",
-  "metaDescription": "Guía operativa sobre Crear Tamaño Personalizado 100×150 mm Conservando Escala Real sin Deformar Barras. Pasos prácticos para Rollo, MUNBYN, KNAON, etiquetas 4×6, balanzas y despacho e-commerce.",
-  "excerpt": "Tutorial práctico sobre Crear Tamaño Personalizado 100×150 mm Conservando Escala Real sin Deformar Barras: guía técnica y operativa sobre crear tamaño personalizado 100×150 mm conservando escala real sin deformar barras, explicando compatibilidad real y configuración.",
-  "quickAnswer": "Para aplicar correctamente Crear Tamaño Personalizado 100×150 mm Conservando Escala Real sin Deformar Barras, verifica tu formato de salida exacto (4×6 pulgadas / 100×150 mm), elige el método de conexión adecuado (USB, Bluetooth o Wi-Fi AirPrint) y utiliza etiquetas fan-fold o en rollo sin DRM. Esta guía técnica y operativa sobre crear tamaño personalizado 100×150 mm conservando escala real sin deformar barras, explicando compatibilidad real y configuración optimiza Rollo, MUNBYN y KNAON bajando el costo por cada 100 envíos a ~US$ 1.80.",
-  "readingMinutes": 6,
+  "seoTitle": "Crear Tamaño Personalizado 100×150 mm Conservando Escala Real sin Deformar Barras | despacholisto.com",
+  "metaDescription": "Aprende a conservar la escala real al 100 % en etiquetas 100×150 mm para evitar códigos de barras deformados o cortes de margen al imprimir.",
+  "excerpt": "Evita códigos de barras comprimidos o cortados al imprimir etiquetas 100×150 mm fijando la escala real al 100 %, márgenes en cero y formato 4×6 nativo.",
+  "quickAnswer": "Para imprimir etiquetas 100×150 mm sin deformar códigos de barras, desactiva 'Ajustar a página' y fija la escala en Tamaño real (100 %) con márgenes en cero y sin encabezados del navegador. Esto conserva la proporción exacta de cada barra en impresoras Rollo, MUNBYN y KNAON y evita etiquetas en blanco adicionales.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial e-commerce fulfillment photography, Oblique shipping counter photography with soft background bokeh and crisp label textures: ecommerce laptop workspace connected to a 4x6 thermal shipping printer generating courier labels, alongside kraft bubble mailers, honeycomb packing paper and isopropyl cleaning pens, directional studio lamp illumination with authentic contrast. Clean geometric barcode stripes only, no readable letters, no brand logos, no watermarks.",
+    "prompt": "Side-profile technical detail shot on 85mm prime lens: realistic scene illustrating 'Crear Tamaño Personalizado 100×150 mm Conservando Escala Real sin Deformar Barras' (papel personalizado 100x150mm ajuste escala impresion tamanos reales) for despacholisto.com, featuring equipment in deep navy blue with satin metallic trim, inside a bright contemporary apartment with minimalist decor, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Crear Tamaño Personalizado 100×150 mm Conservando Escala Real sin Deformar Barras"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Crear Tamaño Personalizado 100×150 mm Conservando Escala Real sin Deformar Barras** evita retrasos en paquetería, códigos ilegibles, atascos de etiquetas y gastos innecesarios por envío. En **DespachoListo.com** elaboramos esta **guía técnica y operativa sobre crear tamaño personalizado 100×150 mm conservando escala real sin deformar barras, explicando compatibilidad real y configuración** aplicada a impresoras térmicas **Rollo, MUNBYN y KNAON**, etiquetas **4×6**, portarrollos y balanzas digitales disponibles en **Amazon Estados Unidos**."
+      "text": "Pocas frustraciones logísticas superan a imprimir treinta etiquetas **100×150 mm** y descubrir que el código de barras salió ligeramente estirado o comprimido porque el navegador aplicó un ajuste automático de página. Cuando la proporción de las barras pierde su **escala real al 100 %**, los lectores ópticos del courier rechazan el paquete; por eso fijar la escala exacta es una regla básica dentro del [hub de configuración para Shopify, Amazon y couriers](/configuracion-shopify-amazon-y-couriers/)."
     },
     {
       "type": "h2",
-      "text": "Claves operativas: Crear Tamaño Personalizado 100×150 mm Conservando Escala Real sin Deformar Barras"
+      "text": "Por qué la escala automática deforma los códigos de barras térmicos"
     },
     {
       "type": "p",
-      "text": "En un flujo de e-commerce real, aplicar correctamente esta **guía técnica y operativa sobre crear tamaño personalizado 100×150 mm conservando escala real sin deformar barras, explicando compatibilidad real y configuración** impacta tanto en tu velocidad de empaque (minutos ahorrados por cada 100 envíos) como en la tasa de lectura a la primera por los lectores láser de USPS, UPS, FedEx, DHL y Mercado Envíos."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla de estación de despacho antes de imprimir en lote",
-      "text": "Configura siempre el tamaño de página exacto en 4 × 6 pulgadas (101.6 × 152.4 mm), verifica que el papel térmico tenga el recubrimiento mirando hacia el cabezal y realiza una prueba de 1 etiqueta antes de mandar 50 guías seguidas."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica en Rollo, MUNBYN y KNAON (y costo × 100 paquetes)"
+      "text": "Un código de barras lineal codifica información en el grosor relativo de sus barras negras y espacios blancos. Si el cuadro de impresión está en **Ajustar al área de impresión** o **92 %**, el motor gráfico comprime esas líneas y puede fusionar barras adyacentes a **203 DPI**. Al bloquear la salida en **Tamaño real (100 %)** tanto en el driver de tu **Rollo Wireless X1040**, **Rollo USB X1038** o **MUNBYN RealWriter 941** como en el navegador, aprovechas sin distorsiones velocidades de [ciento cincuenta milímetros por segundo](/configuracion-shopify-amazon-y-couriers/portal-usps-click-n-ship-rapidez-ciento-cincuenta-milimetros-segundo/) y aseguras un [cierre diario de entregas rápidas](/configuracion-shopify-amazon-y-couriers/portal-usps-click-n-ship-agilizando-cierre-diario-entregas-rapidas/) sin reimpresiones de último minuto."
     },
     {
       "type": "table",
-      "caption": "Matriz técnica aplicada a Crear Tamaño Personalizado 100×150 mm Conservando Escala Real sin Deformar Barras",
       "headers": [
-        "Marca y Modelo",
-        "Volumen y Conexión Celular / PC",
-        "Etiquetas Aceptadas (Rollo / Fan-Fold)",
-        "Costo / 100 Paquetes"
+        "Opción de impresión",
+        "Efecto en la etiqueta 100×150 mm",
+        "Veredicto técnico"
       ],
       "rows": [
         [
-          "**Rollo ([X1040 Wireless](/resenas-impresoras-termicas-4x6/rollo-wireless-x1040-impresora-termica-wifi-airprint-resena/) / X1038 USB)**",
-          "30 a +400/día · Wi-Fi AirPrint nativo o USB estable",
-          "Ranura trasera abierta: Fan-Fold o rollos con portarrollos externo",
-          "US$ 1.50 – US$ 2.40"
+          "Tamaño real / 100 %",
+          "Mantiene proporción exacta 1:1 del código",
+          "Obligatorio para códigos legibles"
         ],
         [
-          "**MUNBYN ([941 USB](/resenas-impresoras-termicas-4x6/munbyn-realwriter-941-itpp941-impresora-termica-usb-resena/) / [RW130B BT](/resenas-impresoras-termicas-4x6/munbyn-rw130b-bluetooth-impresora-termica-resena/) / 941P)**",
-          "10 a 150/día · Bluetooth App móvil + USB (203 / 300 DPI)",
-          "Fan-Fold y rollo externo (bandeja interna en ITPP129)",
-          "US$ 1.60 – US$ 2.50"
+          "Ajustar a página (Fit)",
+          "Reduce la etiqueta y deja márgenes falsos",
+          "Riesgo de barras comprimidas"
         ],
         [
-          "**KNAON ([Y812BT Bluetooth](/resenas-impresoras-termicas-4x6/knaon-y812bt-bluetooth-impresora-termica-economica-resena/))**",
-          "1 a 45/día · Bluetooth (App) + USB/USB-C económico",
-          "Fan-Fold trasero y rollo externo con soporte universal",
-          "US$ 1.60 – US$ 2.50"
+          "Rellenar página (Fill)",
+          "Recorta bordes si el origen era Carta",
+          "Puede cortar el código postal"
         ],
         [
-          "**Comparativa vs Hoja Carta Inkjet/Láser**",
-          "Requiere recortar, alinear y sellar con cinta encima",
-          "Hojas 8.5×11\" + cartuchos de tinta o tóner",
-          "US$ 10.00 – US$ 18.00"
+          "Escala personalizada 95 %",
+          "Altera la relación barra-espacio",
+          "Evitar salvo recorte manual previo"
         ]
-      ]
+      ],
+      "caption": "Opciones de escalado en visores y su efecto sobre etiquetas 100×150 mm"
     },
     {
       "type": "h2",
-      "text": "Procedimiento paso a paso: Crear Tamaño Personalizado 100×150 mm Conservando Escala Real sin Deformar Barras"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Revisa tu modelo de impresora, conexión y formato de etiqueta",
-          "text": "Confirma si tu equipo conecta por USB, Bluetooth (mediante app puente) o Wi-Fi AirPrint nativo, y si alimentas desde pila plegada fan-fold o desde un portarrollos externo."
-        },
-        {
-          "name": "Aplica el ajuste técnico recomendado sin forzar el hardware",
-          "text": "Implementa paso a paso esta guía técnica y operativa sobre crear tamaño personalizado 100×150 mm conservando escala real sin deformar barras, explicando compatibilidad real y configuración, verificando escala al 100 % (sin 'Ajustar a página' si el PDF ya es 4×6\") y contraste de código de barras."
-        },
-        {
-          "name": "Valida pesaje, pegado y escaneo antes de entregar al courier",
-          "text": "Pesa el paquete sellado con Tara/Hold, pega la etiqueta térmica en zona plana (sin doblar las barras por la esquina ni cubrirlas con cinta transparente) y escanea un código de prueba con la cámara del celular."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes al etiquetar y despachar que debes evitar"
+      "text": "Checklist rápido para conservar la escala real en cada envío"
     },
     {
       "type": "ul",
       "items": [
-        "**Cubrir la etiqueta térmica con cinta adhesiva:** la reacción del pegamento con el papel térmico borra el código de barras en pocos días; utiliza etiquetas impermeables y pégalas directamente limpiando el cabezal según nuestra **[guía de limpieza IPA](/calibracion-mantenimiento-y-fallas/como-limpiar-el-cabezal-de-impresora-termica-lineas-blancas/)**.",
-        "**Imprimir guías de Shopify o Mercado Libre en formato carta sin recortar:** activa siempre la salida `4×6` nativa revisando la **[guía de configuración en plataformas](/configuracion-shopify-amazon-y-couriers/configurar-etiquetas-4x6-en-shopify-amazon-y-mercado-envios/)**.",
-        "**Dejar el rollo suelto rodando sobre la mesa:** evita jalones y etiquetas torcidas utilizando pilas fan-fold o un **[portarrollos dual 2-en-1](/etiquetas-termicas-y-portarrollos/mejores-portarrollos-externos-para-rollo-munbyn-y-knaon/)**."
+        "**Selecciona 4×6 en la plataforma emisora**: antes de abrir el diálogo de impresión, confirma que Shopify, Pirate Ship o USPS Click-N-Ship generó la guía en **4×6** y no en hoja Carta.",
+        "**Fija Márgenes en Ninguno (0 mm)**: en Chrome o Edge, despliega Más ajustes y cambia Márgenes a **Ninguno** para que no empuje el recuadro hacia abajo.",
+        "**Desactiva Encabezados y pies de página**: evita que la fecha o la URL del navegador se impriman encima del papel **100×150 mm** y fuercen un salto de etiqueta en blanco.",
+        "**Prueba con la cámara del celular**: escanea la primera etiqueta del lote si cambiaste de navegador o actualizaste el controlador."
       ]
     },
     {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Si trabajas con códigos QR pequeños o etiquetas de inventario muy compactas dentro de tus despachos, la **MUNBYN RealWriter 941P** de **300 DPI** ofrece mayor margen de precisión en trazos finos, aunque siempre debes respetar la escala al **100 %** en el software.",
+      "title": "Escala 100 % antes que cualquier otro ajuste"
+    },
+    {
+      "type": "h2",
+      "text": "Imprime códigos nítidos a escala real desde hoy"
+    },
+    {
       "type": "cta",
-      "text": "¿Necesitas elegir impresora 4×6, etiquetas, portarrollos o balanza para tu tienda hoy? Pregúntale gratis a nuestro Asesor IA."
+      "text": "Consulta las tarjetas de Amazon integradas en esta página para revisar disponibilidad de impresoras Rollo, MUNBYN y KNAON compatibles con formato 100×150 mm, o pregúntale al Asesor IA de despacholisto.com cómo ajustar la escala en tu navegador favorito."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Crear Tamaño Personalizado 100×150 mm Conservando Escala Real sin Deformar Barras sirve igual para Rollo, MUNBYN y KNAON?",
-      "a": "Sí. Aunque varíe la app Bluetooth o el driver USB de cada fabricante, las impresoras térmicas directas 4×6 comparten principios estándar de calibración, contraste, tamaño 101.6 × 152.4 mm y alimentación trasera sin DRM."
+      "q": "¿Por qué me sale una etiqueta en blanco después de cada guía 100×150 mm?",
+      "a": "Ocurre casi siempre cuando está activada la casilla 'Encabezados y pies de página' en el navegador o cuando los márgenes no están en 'Ninguno', lo que hace que el contenido sobrepase los 150 mm de alto y dispare una etiqueta extra vacía."
     },
     {
-      "q": "¿Cuántas etiquetas rinde un paquete de 500 o caja de 4,000 y cuánto cuesta cada 100 paquetes?",
-      "a": "Un paquete de 500 cubre 500 envíos (unos US$ 2.10–2.60 cada 100 paquetes) y una caja de 4,000 baja el costo a US$ 1.30–1.70 cada 100 paquetes, ahorrando hasta un 85 % frente a impresoras de tinta."
+      "q": "¿Cómo fijo la escala al 100 % en el navegador?",
+      "a": "En la ventana de impresión de Chrome, Edge o Safari, abre 'Más ajustes', elige el tamaño de papel 100×150 mm (o 4×6), pon Márgenes en 'Ninguno' y selecciona Escala 'Personalizada: 100' o 'Tamaño real'."
     },
     {
-      "q": "¿Dónde consultar precios de equipos y accesorios relacionados en Amazon?",
-      "a": "En las tarjetas de producto integradas en esta página puedes consultar disponibilidad y precio actualizado en Amazon Estados Unidos (amazon.com) y Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "USPS Packaging & Label Placement Standards",
-      "url": "https://pe.usps.com/"
+      "q": "¿Puedo encoger una guía tamaño Carta al 50 % para que quepa en 100×150 mm?",
+      "a": "No; las barras deben mantener su relación de ancho original. Si el archivo fue generado en tamaño Carta, primero conviértelo o recórtalo a 4×6 en tu plataforma o visor antes de imprimirlo en Rollo o MUNBYN."
     }
   ],
   "related": [
-    "/configuracion-shopify-amazon-y-couriers/",
-    "/configuracion-shopify-amazon-y-couriers/rotacion-vertical-horizontal-eliminacion-fallos-comunicacion-bluetooth-cerca/",
-    "/configuracion-shopify-amazon-y-couriers/rotacion-vertical-horizontal-aprovechamiento-ofertas-cajas-grandes-mayorista/",
-    "/configuracion-shopify-amazon-y-couriers/rotacion-vertical-horizontal-preparacion-segura-botellas-articulos-pesados/"
+    "/configuracion-shopify-amazon-y-couriers/portal-usps-click-n-ship-rapidez-ciento-cincuenta-milimetros-segundo/",
+    "/configuracion-shopify-amazon-y-couriers/portal-usps-click-n-ship-descuento-embalajes-funcion-peso-exacto/",
+    "/configuracion-shopify-amazon-y-couriers/portal-usps-click-n-ship-resguardo-insumos-sombra-ambiente-seco/",
+    "/configuracion-shopify-amazon-y-couriers/portal-usps-click-n-ship-agilizando-cierre-diario-entregas-rapidas/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/papel-personalizado-100x150mm-ajuste-escala-impresion-tamanos-reales.webp"
 }

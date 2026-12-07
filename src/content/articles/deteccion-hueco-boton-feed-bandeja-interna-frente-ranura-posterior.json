@@ -4,141 +4,123 @@
   "path": "/calibracion-mantenimiento-y-fallas/deteccion-hueco-boton-feed-bandeja-interna-frente-ranura-posterior/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "deteccion hueco boton feed bandeja interna frente ranura posterior",
   "title": "Calibración Automática con Botón Feed (Gap) evaluando Bandeja Interna vs Ranura Trasera",
-  "seoTitle": "Calibración Automática con Botón Feed (Gap) evaluando Bandeja Interna vs Ranura Trasera | DespachoListo.com",
-  "metaDescription": "Guía operativa sobre Calibración Automática con Botón Feed (Gap) evaluando Bandeja Interna vs Ranura Trasera. Pasos prácticos para Rollo, MUNBYN, KNAON, etiquetas 4×6, balanzas y despacho e-commerce.",
-  "excerpt": "Tutorial práctico sobre Calibración Automática con Botón Feed (Gap) evaluando Bandeja Interna vs Ranura Trasera: guía técnica y operativa sobre calibración automática con botón feed (gap) evaluando bandeja interna vs ranura trasera, explicando compatibilidad real y configuración.",
-  "quickAnswer": "Para aplicar correctamente Calibración Automática con Botón Feed (Gap) evaluando Bandeja Interna vs Ranura Trasera, verifica tu formato de salida exacto (4×6 pulgadas / 100×150 mm), elige el método de conexión adecuado (USB, Bluetooth o Wi-Fi AirPrint) y utiliza etiquetas fan-fold o en rollo sin DRM. Esta guía técnica y operativa sobre calibración automática con botón feed (gap) evaluando bandeja interna vs ranura trasera, explicando compatibilidad real y configuración optimiza Rollo, MUNBYN y KNAON bajando el costo por cada 100 envíos a ~US$ 1.80.",
+  "seoTitle": "Calibración Automática con Botón Feed (Gap) evaluando Bandeja Interna vs Ranura Trasera | despacholisto.com",
+  "metaDescription": "Descubre las diferencias al calibrar el botón Feed (Gap) entre bandeja interna y ranura trasera en impresoras térmicas Rollo, MUNBYN y KNAON.",
+  "excerpt": "Compara cómo calibra el sensor de hueco (Feed) entre impresoras con bandeja interna como MUNBYN RW402B y ranura trasera con fan-fold como Rollo o KNAON.",
+  "quickAnswer": "La calibración con el botón Feed mide la luz entre etiquetas (gap), pero la tensión mecánica cambia según el origen del papel: la bandeja interna (MUNBYN RW402B) protege rollos medianos en escritorios pequeños, mientras la ranura trasera (Rollo X1040, KNAON) logra tracción recta y sin resistencia usando pilas fan-fold.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial e-commerce fulfillment photography, Detailed close-up focusing on crisp geometric barcode lines printed cleanly on matte thermal paper: open 4x6 thermal printer cover showing clean platen roller and thermal printhead maintenance setup, beside a corrugated dispenser carton of 4x6 labels and ceramic safety box cutter, directional studio lamp illumination with authentic contrast. Clean geometric barcode stripes only, no readable letters, no brand logos, no watermarks.",
+    "prompt": "Eye-level 35mm editorial documentary photograph: realistic scene illustrating 'Calibración Automática con Botón Feed (Gap) evaluando Bandeja Interna vs Ranura Trasera' (deteccion hueco boton feed bandeja interna frente ranura posterior) for despacholisto.com, featuring equipment in deep navy blue with satin metallic trim, on a matte dark-gray technical mat with measuring tools nearby, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Calibración Automática con Botón Feed (Gap) evaluando Bandeja Interna vs Ranura Trasera"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Calibración Automática con Botón Feed (Gap) evaluando Bandeja Interna vs Ranura Trasera** evita retrasos en paquetería, códigos ilegibles, atascos de etiquetas y gastos innecesarios por envío. En **DespachoListo.com** elaboramos esta **guía técnica y operativa sobre calibración automática con botón feed (gap) evaluando bandeja interna vs ranura trasera, explicando compatibilidad real y configuración** aplicada a impresoras térmicas **Rollo, MUNBYN y KNAON**, etiquetas **4×6**, portarrollos y balanzas digitales disponibles en **Amazon Estados Unidos**."
+      "text": "Presionar el botón **Feed** hasta escuchar el pitido debería alinear el corte exacto entre etiqueta y etiqueta en cuestión de segundos. Sin embargo, muchas veces la impresora arroja tres etiquetas en blanco o imprime el código montado sobre la línea de perforación porque la tensión física del papel cambió. El comportamiento del sensor óptico varía notablemente según alimentes el material desde una **bandeja interna** o desde la **ranura trasera**."
     },
     {
       "type": "h2",
-      "text": "Claves operativas: Calibración Automática con Botón Feed (Gap) evaluando Bandeja Interna vs Ranura Trasera"
+      "text": "Bandeja interna frente a ranura trasera: impacto en el sensor de hueco"
     },
     {
       "type": "p",
-      "text": "En un flujo de e-commerce real, aplicar correctamente esta **guía técnica y operativa sobre calibración automática con botón feed (gap) evaluando bandeja interna vs ranura trasera, explicando compatibilidad real y configuración** impacta tanto en tu velocidad de empaque (minutos ahorrados por cada 100 envíos) como en la tasa de lectura a la primera por los lectores láser de USPS, UPS, FedEx, DHL y Mercado Envíos."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla de estación de despacho antes de imprimir en lote",
-      "text": "Configura siempre el tamaño de página exacto en 4 × 6 pulgadas (101.6 × 152.4 mm), verifica que el papel térmico tenga el recubrimiento mirando hacia el cabezal y realiza una prueba de 1 etiqueta antes de mandar 50 guías seguidas."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica en Rollo, MUNBYN y KNAON (y costo × 100 paquetes)"
+      "text": "Las impresoras con compartimento interior —como la **MUNBYN RW402B / 130B**— alojan el rollo dentro del chasis, protegiendo el trayecto del polvo y manteniendo un ángulo corto hacia el rodillo. En contraste, equipos de alimentación posterior como la **Rollo X1040**, **Rollo X1038**, **MUNBYN 941** o **KNAON** reciben el papel en línea recta desde una pila **fan-fold** o un portarrollos externo. Si el rollo externo tiene demasiada inercia o la pila fan-fold roza la pared, la tracción varía y el sensor óptico calcula mal la distancia entre huecos (*gaps*), afectando un ritmo de [cien guías por hora](/calibracion-mantenimiento-y-fallas/desvanecimiento-bajo-cinta-adhesiva-velocidad-constante-cien-guias-hora/)."
     },
     {
       "type": "table",
-      "caption": "Matriz técnica aplicada a Calibración Automática con Botón Feed (Gap) evaluando Bandeja Interna vs Ranura Trasera",
       "headers": [
-        "Marca y Modelo",
-        "Volumen y Conexión Celular / PC",
-        "Etiquetas Aceptadas (Rollo / Fan-Fold)",
-        "Costo / 100 Paquetes"
+        "Criterio de alimentación",
+        "Bandeja interna (ej. MUNBYN RW402B)",
+        "Ranura trasera (ej. Rollo X1040 / KNAON)"
       ],
       "rows": [
         [
-          "**Rollo ([X1040 Wireless](/resenas-impresoras-termicas-4x6/rollo-wireless-x1040-impresora-termica-wifi-airprint-resena/) / X1038 USB)**",
-          "30 a +400/día · Wi-Fi AirPrint nativo o USB estable",
-          "Ranura trasera abierta: Fan-Fold o rollos con portarrollos externo",
-          "US$ 1.50 – US$ 2.40"
+          "Tensión al jalar la etiqueta",
+          "Baja y uniforme en rollos estándar (250–500 u.)",
+          "Depende de la distancia y alineación del soporte externo"
         ],
         [
-          "**MUNBYN ([941 USB](/resenas-impresoras-termicas-4x6/munbyn-realwriter-941-itpp941-impresora-termica-usb-resena/) / [RW130B BT](/resenas-impresoras-termicas-4x6/munbyn-rw130b-bluetooth-impresora-termica-resena/) / 941P)**",
-          "10 a 150/día · Bluetooth App móvil + USB (203 / 300 DPI)",
-          "Fan-Fold y rollo externo (bandeja interna en ITPP129)",
-          "US$ 1.60 – US$ 2.50"
+          "Compatibilidad con fan-fold",
+          "También admite ranura trasera al retirar el rollo interno",
+          "Nativa y recta; ideal para pilas planas de 500+ etiquetas"
         ],
         [
-          "**KNAON ([Y812BT Bluetooth](/resenas-impresoras-termicas-4x6/knaon-y812bt-bluetooth-impresora-termica-economica-resena/))**",
-          "1 a 45/día · Bluetooth (App) + USB/USB-C económico",
-          "Fan-Fold trasero y rollo externo con soporte universal",
-          "US$ 1.60 – US$ 2.50"
+          "Curvatura del papel al salir",
+          "Ligera curvatura al final del rollo pequeño",
+          "Plana con fan-fold; sin efecto memoria de bobina"
         ],
         [
-          "**Comparativa vs Hoja Carta Inkjet/Láser**",
-          "Requiere recortar, alinear y sellar con cinta encima",
-          "Hojas 8.5×11\" + cartuchos de tinta o tóner",
-          "US$ 10.00 – US$ 18.00"
+          "Recalibración al cambiar lote",
+          "Rápida: 1 pulsación larga de Feed tras cerrar la tapa",
+          "Obligatorio centrar guías traseras antes de pulsar Feed"
         ]
-      ]
+      ],
+      "caption": "Comparación técnica del comportamiento de calibración según tipo de carga"
     },
     {
       "type": "h2",
-      "text": "Procedimiento paso a paso: Calibración Automática con Botón Feed (Gap) evaluando Bandeja Interna vs Ranura Trasera"
+      "text": "Cómo calibrar el botón Feed correctamente en ambos sistemas"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Revisa tu modelo de impresora, conexión y formato de etiqueta",
-          "text": "Confirma si tu equipo conecta por USB, Bluetooth (mediante app puente) o Wi-Fi AirPrint nativo, y si alimentas desde pila plegada fan-fold o desde un portarrollos externo."
+          "name": "Alinea la entrada sin holguras excesivas",
+          "text": "Si usas ranura trasera, deja al menos 12 cm libres detrás de la impresora; si usas bandeja interna, verifica que el rollo gire libremente sobre sus ejes."
         },
         {
-          "name": "Aplica el ajuste técnico recomendado sin forzar el hardware",
-          "text": "Implementa paso a paso esta guía técnica y operativa sobre calibración automática con botón feed (gap) evaluando bandeja interna vs ranura trasera, explicando compatibilidad real y configuración, verificando escala al 100 % (sin 'Ajustar a página' si el PDF ya es 4×6\") y contraste de código de barras."
+          "name": "Cierra la cubierta y enciende el equipo",
+          "text": "Asegúrate de que la primera etiqueta asome apenas 2 o 3 mm fuera del rodillo frontal antes de iniciar la detección automática."
         },
         {
-          "name": "Valida pesaje, pegado y escaneo antes de entregar al courier",
-          "text": "Pesa el paquete sellado con Tara/Hold, pega la etiqueta térmica en zona plana (sin doblar las barras por la esquina ni cubrirlas con cinta transparente) y escanea un código de prueba con la cámara del celular."
+          "name": "Mantén pulsado el botón Feed (Gap)",
+          "text": "Sostén el botón de 3 a 5 segundos hasta que el LED parpadee o suene un pitido; la impresora avanzará 2 o 3 etiquetas midiendo el paso de luz entre huecos."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes al etiquetar y despachar que debes evitar"
+      "type": "callout",
+      "variant": "tip",
+      "text": "Al cambiar entre rollos internos y etiquetas fan-fold por la ranura trasera, nunca reutilices la calibración anterior: aunque ambas midan 4×6 pulgadas, el grosor del papel respaldo (liner) cambia la cantidad de luz infrarroja que atraviesa el hueco. Mantén tu estación ordenada siguiendo nuestros consejos de [escritorio con cables ocultos y flujo limpio](/calibracion-mantenimiento-y-fallas/desvanecimiento-bajo-cinta-adhesiva-estabilidad-escritorio-ordenado-cables-ocultos/) y revisa más guías en el [hub de calibración y fallas](/calibracion-mantenimiento-y-fallas/).",
+      "title": "Recalibra siempre al cambiar de proveedor de papel"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Cubrir la etiqueta térmica con cinta adhesiva:** la reacción del pegamento con el papel térmico borra el código de barras en pocos días; utiliza etiquetas impermeables y pégalas directamente limpiando el cabezal según nuestra **[guía de limpieza IPA](/calibracion-mantenimiento-y-fallas/como-limpiar-el-cabezal-de-impresora-termica-lineas-blancas/)**.",
-        "**Imprimir guías de Shopify o Mercado Libre en formato carta sin recortar:** activa siempre la salida `4×6` nativa revisando la **[guía de configuración en plataformas](/configuracion-shopify-amazon-y-couriers/configurar-etiquetas-4x6-en-shopify-amazon-y-mercado-envios/)**.",
-        "**Dejar el rollo suelto rodando sobre la mesa:** evita jalones y etiquetas torcidas utilizando pilas fan-fold o un **[portarrollos dual 2-en-1](/etiquetas-termicas-y-portarrollos/mejores-portarrollos-externos-para-rollo-munbyn-y-knaon/)**."
-      ]
+      "type": "h2",
+      "text": "Elegir el mecanismo correcto según tu espacio y volumen"
+    },
+    {
+      "type": "p",
+      "text": "Si tu mesa es estrecha y trabajas con rollos medianos, la bandeja interna de la **MUNBYN RW402B** simplifica la calibración diaria al eliminar soportes sueltos. Por el contrario, si buscas recargas continuas sin abrir la tapa en plena jornada, la alimentación recta trasera con pilas **fan-fold** en una **Rollo X1038** o **X1040** ofrece la menor resistencia mecánica posible."
     },
     {
       "type": "cta",
-      "text": "¿Necesitas elegir impresora 4×6, etiquetas, portarrollos o balanza para tu tienda hoy? Pregúntale gratis a nuestro Asesor IA."
+      "text": "Compara modelos con bandeja interna y ranura trasera en las tarjetas de Amazon de esta página o consulta al Asesor IA de despacholisto.com para elegir el formato ideal para tu mesa."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Calibración Automática con Botón Feed (Gap) evaluando Bandeja Interna vs Ranura Trasera sirve igual para Rollo, MUNBYN y KNAON?",
-      "a": "Sí. Aunque varíe la app Bluetooth o el driver USB de cada fabricante, las impresoras térmicas directas 4×6 comparten principios estándar de calibración, contraste, tamaño 101.6 × 152.4 mm y alimentación trasera sin DRM."
+      "q": "¿Puedo usar etiquetas fan-fold en una impresora con bandeja interna?",
+      "a": "Sí, la MUNBYN RW402B / 130B incluye una ranura posterior además de su compartimento interno. Solo debes retirar el rollo interior, pasar la pila fan-fold por detrás y recalibrar con el botón Feed."
     },
     {
-      "q": "¿Cuántas etiquetas rinde un paquete de 500 o caja de 4,000 y cuánto cuesta cada 100 paquetes?",
-      "a": "Un paquete de 500 cubre 500 envíos (unos US$ 2.10–2.60 cada 100 paquetes) y una caja de 4,000 baja el costo a US$ 1.30–1.70 cada 100 paquetes, ahorrando hasta un 85 % frente a impresoras de tinta."
+      "q": "¿Por qué mi impresora avanza 4 o 5 etiquetas y marca error rojo tras pulsar Feed?",
+      "a": "Ocurre cuando la tensión del rollo externo frena la primera pasada o cuando el papel tiene un respaldo demasiado opaco. Asegúrate de que el rollo gire sin rozar la mesa ni los cables antes de pulsar Feed."
     },
     {
-      "q": "¿Dónde consultar precios de equipos y accesorios relacionados en Amazon?",
-      "a": "En las tarjetas de producto integradas en esta página puedes consultar disponibilidad y precio actualizado en Amazon Estados Unidos (amazon.com) y Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "USPS Packaging & Label Placement Standards",
-      "url": "https://pe.usps.com/"
+      "q": "¿Qué sistema descalibra menos el sensor con el uso diario?",
+      "a": "La entrada trasera con etiquetas fan-fold suele ser la más estable, ya que las etiquetas entran planas, sin curvatura de bobina ni peso de giro que altere el avance del motor paso a paso."
     }
   ],
   "related": [
-    "/calibracion-mantenimiento-y-fallas/",
-    "/calibracion-mantenimiento-y-fallas/quitar-pegamento-rodillo-platen-configuracion-inicial-pasos-claros-principiante/",
-    "/calibracion-mantenimiento-y-fallas/quitar-pegamento-rodillo-platen-compatibilidad-total-papel-blanco-colores/",
-    "/calibracion-mantenimiento-y-fallas/quitar-pegamento-rodillo-platen-respaldo-bultos-altos-apilados-orden/"
+    "/calibracion-mantenimiento-y-fallas/reset-fabrica-sensores-opticos-preparacion-segura-botellas-articulos-pesados/",
+    "/calibracion-mantenimiento-y-fallas/desvanecimiento-bajo-cinta-adhesiva-velocidad-constante-cien-guias-hora/",
+    "/calibracion-mantenimiento-y-fallas/desvanecimiento-bajo-cinta-adhesiva-combinacion-sobres-burbuja-cinta-engomada/",
+    "/calibracion-mantenimiento-y-fallas/desvanecimiento-bajo-cinta-adhesiva-estabilidad-escritorio-ordenado-cables-ocultos/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/deteccion-hueco-boton-feed-bandeja-interna-frente-ranura-posterior.webp"
 }

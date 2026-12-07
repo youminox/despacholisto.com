@@ -4,141 +4,118 @@
   "path": "/resolucion-dpi-codigos-de-barras-y-formatos/ancho-soportado-157-a-43-desprendimiento-manual-troquelado-limpio-seguro/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "ancho soportado 157 a 43 desprendimiento manual troquelado limpio seguro",
   "title": "Tamaños de Ancho Soportados (1.57\" a 4.3\") Desprendiendo Etiquetas por Línea Perforada",
-  "seoTitle": "Tamaños de Ancho Soportados (1.57\" a 4.3\") Desprendiendo Etiquetas por Línea Perforada | DespachoListo.com",
-  "metaDescription": "Guía operativa sobre Tamaños de Ancho Soportados (1.57\" a 4.3\") Desprendiendo Etiquetas por Línea Perforada. Pasos prácticos para Rollo, MUNBYN, KNAON, etiquetas 4×6, balanzas y despacho e-commerce.",
-  "excerpt": "Tutorial práctico sobre Tamaños de Ancho Soportados (1.57\" a 4.3\") Desprendiendo Etiquetas por Línea Perforada: guía técnica y operativa sobre tamaños de ancho soportados (1.57\" a 4.3\") desprendiendo etiquetas por línea perforada, explicando compatibilidad real y configuración.",
-  "quickAnswer": "Para aplicar correctamente Tamaños de Ancho Soportados (1.57\" a 4.3\") Desprendiendo Etiquetas por Línea Perforada, verifica tu formato de salida exacto (4×6 pulgadas / 100×150 mm), elige el método de conexión adecuado (USB, Bluetooth o Wi-Fi AirPrint) y utiliza etiquetas fan-fold o en rollo sin DRM. Esta guía técnica y operativa sobre tamaños de ancho soportados (1.57\" a 4.3\") desprendiendo etiquetas por línea perforada, explicando compatibilidad real y configuración optimiza Rollo, MUNBYN y KNAON bajando el costo por cada 100 envíos a ~US$ 1.80.",
-  "readingMinutes": 6,
+  "seoTitle": "Tamaños de Ancho Soportados (1.57\" a 4.3\") Desprendiendo Etiquetas por Línea Perforada | despacholisto.com",
+  "metaDescription": "Desprende etiquetas de 1.57\" a 4.3\" por su línea perforada sin rasgar códigos de barras ni atascar tu impresora térmica Rollo o MUNBYN.",
+  "excerpt": "Aprende a calibrar la línea perforada y el ángulo de corte manual en impresoras de 1.57\" a 4.3\" para separar etiquetas rápido sin dañar códigos de barras.",
+  "quickAnswer": "Para un desprendimiento limpio en impresoras de **1.57\" a 4.3\"**, utiliza etiquetas con **línea perforada** en la brecha de separación, calibra el sensor de papel tras cada recarga y ajusta el **Tear-Off Offset** en **+1 a +2 mm** si la perforación queda dentro de la tapa. Tira siempre en ángulo diagonal de **45°**.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial e-commerce fulfillment photography, Side-profile studio shot highlighting rear label slot, feed alignment and sleek compact chassis: macro studio photograph of high-contrast barcode stripes printed cleanly on a matte thermal label, in a sunlit boutique clothing backroom with stacked folded mailers and shipping cartons, warm golden-hour afternoon sunlight streaming into a modern studio. Clean geometric barcode stripes only, no readable letters, no brand logos, no watermarks.",
+    "prompt": "Diagonal isometric product-in-use composition in modern home setting: realistic scene illustrating 'Tamaños de Ancho Soportados (1.57\" a 4.3\") Desprendiendo Etiquetas por Línea Perforada' (ancho soportado 157 a 43 desprendimiento manual troquelado limpio seguro) for despacholisto.com, featuring equipment in sleek titanium silver with carbon-gray texture, on a clean stone countertop with neatly arranged accessories, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Tamaños de Ancho Soportados (1.57\" a 4.3\") Desprendiendo Etiquetas por Línea Perforada"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Tamaños de Ancho Soportados (1.57\" a 4.3\") Desprendiendo Etiquetas por Línea Perforada** evita retrasos en paquetería, códigos ilegibles, atascos de etiquetas y gastos innecesarios por envío. En **DespachoListo.com** elaboramos esta **guía técnica y operativa sobre tamaños de ancho soportados (1.57\" a 4.3\") desprendiendo etiquetas por línea perforada, explicando compatibilidad real y configuración** aplicada a impresoras térmicas **Rollo, MUNBYN y KNAON**, etiquetas **4×6**, portarrollos y balanzas digitales disponibles en **Amazon Estados Unidos**."
+      "text": "Cuando imprimes lotes de **30 o 50 guías seguidas** en una impresora sin guillotina automática —como la **Rollo X1038**, **Rollo X1040** o **MUNBYN RealWriter 941**—, el corte manual define la velocidad real de tu mesa. Si el troquelado entre etiquetas no coincide con el borde dentado de salida, terminas rasgando la parte inferior del código de barras o dejando flecos de papel que atascan el siguiente envío."
     },
     {
       "type": "h2",
-      "text": "Claves operativas: Tamaños de Ancho Soportados (1.57\" a 4.3\") Desprendiendo Etiquetas por Línea Perforada"
+      "text": "Anatomía de la línea perforada entre 1.57\" y 4.3\""
     },
     {
       "type": "p",
-      "text": "En un flujo de e-commerce real, aplicar correctamente esta **guía técnica y operativa sobre tamaños de ancho soportados (1.57\" a 4.3\") desprendiendo etiquetas por línea perforada, explicando compatibilidad real y configuración** impacta tanto en tu velocidad de empaque (minutos ahorrados por cada 100 envíos) como en la tasa de lectura a la primera por los lectores láser de USPS, UPS, FedEx, DHL y Mercado Envíos."
+      "text": "Los rollos y pilas **fan-fold** compatibles con el rango de **1.57\" a 4.3\"** incorporan una perforación transversal justo en la brecha de **2 mm a 3 mm** que separa cada etiqueta. En impresoras de sobremesa con barra metálica o plástica de corte, la precisión del sensor de brecha es clave: si el cabezal avanza **1.5 mm** de más o de menos, el tirón recae sobre el papel térmico en lugar de la línea troquelada. Puedes profundizar en ajustes de rodillo y suciedad en nuestra guía sobre [residuos de adhesivo y desviación de rodillo](/resolucion-dpi-codigos-de-barras-y-formatos/equilibrio-velocidad-contraste-limpieza-residuos-pegamento-desvio-rodillo/)."
+    },
+    {
+      "type": "h2",
+      "text": "Comparativa de métodos de separación según tu volumen diario"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Mecanismo",
+        "Equipos habituales",
+        "Ventaja operativa",
+        "Precaución clave"
+      ],
+      "rows": [
+        [
+          "Barra dentada superior + línea perforada",
+          "Rollo X1038, X1040, MUNBYN 941 / 130B",
+          "Cero mantenimiento mecánico, corte al instante",
+          "Tirar en ángulo de 45° hacia el operador"
+        ],
+        [
+          "Liner continuo sin perforación",
+          "Rollos genéricos económicos",
+          "Permite largos variables",
+          "Exige tijera o cuchilla; riesgo de corte torcido"
+        ],
+        [
+          "Cortador automático integrado",
+          "Modelos industriales Brother",
+          "Separa etiquetas sin perforación previa",
+          "Requiere limpieza frecuente si hay goma expuesta"
+        ]
+      ],
+      "caption": "Opciones de corte y separación en impresoras térmicas de 1.57\" a 4.3\""
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Regla de estación de despacho antes de imprimir en lote",
-      "text": "Configura siempre el tamaño de página exacto en 4 × 6 pulgadas (101.6 × 152.4 mm), verifica que el papel térmico tenga el recubrimiento mirando hacia el cabezal y realiza una prueba de 1 etiqueta antes de mandar 50 guías seguidas."
+      "text": "Nunca tires de la etiqueta hacia arriba en perpendicular al cabezal: haz un movimiento firme en diagonal hacia abajo y hacia un lado para que la perforación se abra limpiamente sin despegar el papel del respaldo siliconado. Revisa más estándares en el [hub de resolución y formatos](/resolucion-dpi-codigos-de-barras-y-formatos/).",
+      "title": "Ángulo correcto de desprendimiento manual"
     },
     {
       "type": "h2",
-      "text": "Cómo aplica en Rollo, MUNBYN y KNAON (y costo × 100 paquetes)"
-    },
-    {
-      "type": "table",
-      "caption": "Matriz técnica aplicada a Tamaños de Ancho Soportados (1.57\" a 4.3\") Desprendiendo Etiquetas por Línea Perforada",
-      "headers": [
-        "Marca y Modelo",
-        "Volumen y Conexión Celular / PC",
-        "Etiquetas Aceptadas (Rollo / Fan-Fold)",
-        "Costo / 100 Paquetes"
-      ],
-      "rows": [
-        [
-          "**Rollo ([X1040 Wireless](/resenas-impresoras-termicas-4x6/rollo-wireless-x1040-impresora-termica-wifi-airprint-resena/) / X1038 USB)**",
-          "30 a +400/día · Wi-Fi AirPrint nativo o USB estable",
-          "Ranura trasera abierta: Fan-Fold o rollos con portarrollos externo",
-          "US$ 1.50 – US$ 2.40"
-        ],
-        [
-          "**MUNBYN ([941 USB](/resenas-impresoras-termicas-4x6/munbyn-realwriter-941-itpp941-impresora-termica-usb-resena/) / [RW130B BT](/resenas-impresoras-termicas-4x6/munbyn-rw130b-bluetooth-impresora-termica-resena/) / 941P)**",
-          "10 a 150/día · Bluetooth App móvil + USB (203 / 300 DPI)",
-          "Fan-Fold y rollo externo (bandeja interna en ITPP129)",
-          "US$ 1.60 – US$ 2.50"
-        ],
-        [
-          "**KNAON ([Y812BT Bluetooth](/resenas-impresoras-termicas-4x6/knaon-y812bt-bluetooth-impresora-termica-economica-resena/))**",
-          "1 a 45/día · Bluetooth (App) + USB/USB-C económico",
-          "Fan-Fold trasero y rollo externo con soporte universal",
-          "US$ 1.60 – US$ 2.50"
-        ],
-        [
-          "**Comparativa vs Hoja Carta Inkjet/Láser**",
-          "Requiere recortar, alinear y sellar con cinta encima",
-          "Hojas 8.5×11\" + cartuchos de tinta o tóner",
-          "US$ 10.00 – US$ 18.00"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Procedimiento paso a paso: Tamaños de Ancho Soportados (1.57\" a 4.3\") Desprendiendo Etiquetas por Línea Perforada"
+      "text": "Cómo calibrar la posición de corte y evitar residuos en el rodillo"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Revisa tu modelo de impresora, conexión y formato de etiqueta",
-          "text": "Confirma si tu equipo conecta por USB, Bluetooth (mediante app puente) o Wi-Fi AirPrint nativo, y si alimentas desde pila plegada fan-fold o desde un portarrollos externo."
+          "name": "Ejecuta la calibración de brecha tras cargar el rollo",
+          "text": "Mantén presionado el botón de alimentación en tu **MUNBYN 130B** o **Rollo X1040** hasta oír el pitido de detección para centrar el troquelado sobre la barra de corte."
         },
         {
-          "name": "Aplica el ajuste técnico recomendado sin forzar el hardware",
-          "text": "Implementa paso a paso esta guía técnica y operativa sobre tamaños de ancho soportados (1.57\" a 4.3\") desprendiendo etiquetas por línea perforada, explicando compatibilidad real y configuración, verificando escala al 100 % (sin 'Ajustar a página' si el PDF ya es 4×6\") y contraste de código de barras."
+          "name": "Ajusta el desplazamiento (Tear-Off Offset) en milímetros",
+          "text": "Si la línea perforada queda oculta dentro de la carcasa al terminar de imprimir, suma **+1 mm o +2 mm** en las preferencias del controlador para exponer la perforación completa."
         },
         {
-          "name": "Valida pesaje, pegado y escaneo antes de entregar al courier",
-          "text": "Pesa el paquete sellado con Tara/Hold, pega la etiqueta térmica en zona plana (sin doblar las barras por la esquina ni cubrirlas con cinta transparente) y escanea un código de prueba con la cámara del celular."
+          "name": "Almacena el soporte externo en línea recta",
+          "text": "Un [portarrollos externo 2-en-1 estable](/resolucion-dpi-codigos-de-barras-y-formatos/fallo-lectura-escaner-laser-soporte-externo-doble-funcion-estable/) evita tirones laterales al cortar formatos estrechos de **2×1\"** o **4×6\"**."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes al etiquetar y despachar que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Cubrir la etiqueta térmica con cinta adhesiva:** la reacción del pegamento con el papel térmico borra el código de barras en pocos días; utiliza etiquetas impermeables y pégalas directamente limpiando el cabezal según nuestra **[guía de limpieza IPA](/calibracion-mantenimiento-y-fallas/como-limpiar-el-cabezal-de-impresora-termica-lineas-blancas/)**.",
-        "**Imprimir guías de Shopify o Mercado Libre en formato carta sin recortar:** activa siempre la salida `4×6` nativa revisando la **[guía de configuración en plataformas](/configuracion-shopify-amazon-y-couriers/configurar-etiquetas-4x6-en-shopify-amazon-y-mercado-envios/)**.",
-        "**Dejar el rollo suelto rodando sobre la mesa:** evita jalones y etiquetas torcidas utilizando pilas fan-fold o un **[portarrollos dual 2-en-1](/etiquetas-termicas-y-portarrollos/mejores-portarrollos-externos-para-rollo-munbyn-y-knaon/)**."
-      ]
-    },
-    {
       "type": "cta",
-      "text": "¿Necesitas elegir impresora 4×6, etiquetas, portarrollos o balanza para tu tienda hoy? Pregúntale gratis a nuestro Asesor IA."
+      "text": "Explora los modelos con sensor de brecha preciso y los insumos troquelados compatibles en las tarjetas de Amazon integradas, o pídele ayuda al Asesor IA para afinar tu estación de corte manual."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Tamaños de Ancho Soportados (1.57\" a 4.3\") Desprendiendo Etiquetas por Línea Perforada sirve igual para Rollo, MUNBYN y KNAON?",
-      "a": "Sí. Aunque varíe la app Bluetooth o el driver USB de cada fabricante, las impresoras térmicas directas 4×6 comparten principios estándar de calibración, contraste, tamaño 101.6 × 152.4 mm y alimentación trasera sin DRM."
+      "q": "¿Por qué el corte manual rasga la base de la etiqueta en lugar de la línea perforada?",
+      "a": "Ocurre porque el parámetro Tear-Off Offset está en cero o desajustado tras cambiar de fabricante de etiquetas. Sumar entre 1 y 2 mm en el controlador suele alinear la perforación exactamente con la barra de corte."
     },
     {
-      "q": "¿Cuántas etiquetas rinde un paquete de 500 o caja de 4,000 y cuánto cuesta cada 100 paquetes?",
-      "a": "Un paquete de 500 cubre 500 envíos (unos US$ 2.10–2.60 cada 100 paquetes) y una caja de 4,000 baja el costo a US$ 1.30–1.70 cada 100 paquetes, ahorrando hasta un 85 % frente a impresoras de tinta."
+      "q": "¿Es obligatorio comprar etiquetas con línea perforada si no tengo cortador automático?",
+      "a": "Para lotes medianos y altos en Rollo o MUNBYN, la línea perforada es indispensable porque permite separar etiquetas en menos de un segundo sin tijeras y sin exponer adhesivo en una cuchilla."
     },
     {
-      "q": "¿Dónde consultar precios de equipos y accesorios relacionados en Amazon?",
-      "a": "En las tarjetas de producto integradas en esta página puedes consultar disponibilidad y precio actualizado en Amazon Estados Unidos (amazon.com) y Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "USPS Packaging & Label Placement Standards",
-      "url": "https://pe.usps.com/"
+      "q": "¿El corte manual deja residuos de pegamento en la barra de la impresora?",
+      "a": "No debería quedar goma en la barra si el corte se realiza exactamente por la brecha de 2–3 mm donde solo hay papel respaldo siliconado y no adhesivo activo."
     }
   ],
   "related": [
-    "/resolucion-dpi-codigos-de-barras-y-formatos/",
-    "/resolucion-dpi-codigos-de-barras-y-formatos/formatos-3x2-y-2x3-inventario-comparativa-calidad-adhesivo-invierno-verano/",
-    "/resolucion-dpi-codigos-de-barras-y-formatos/formatos-3x2-y-2x3-inventario-cierre-ordenado-jornada-logistica-diaria/",
-    "/resolucion-dpi-codigos-de-barras-y-formatos/negro-intenso-a-150mms-velocidad-constante-cien-guias-hora/"
+    "/resolucion-dpi-codigos-de-barras-y-formatos/equilibrio-velocidad-contraste-limpieza-residuos-pegamento-desvio-rodillo/",
+    "/resolucion-dpi-codigos-de-barras-y-formatos/equilibrio-velocidad-contraste-volumen-cajas-cuatro-mil-mayorista/",
+    "/resolucion-dpi-codigos-de-barras-y-formatos/equilibrio-velocidad-contraste-inspeccion-previa-entrega-repartidor-diaria/",
+    "/resolucion-dpi-codigos-de-barras-y-formatos/fallo-lectura-escaner-laser-soporte-externo-doble-funcion-estable/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/ancho-soportado-157-a-43-desprendimiento-manual-troquelado-limpio-seguro.webp"
 }

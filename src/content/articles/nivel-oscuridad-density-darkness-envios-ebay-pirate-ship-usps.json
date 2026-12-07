@@ -4,141 +4,126 @@
   "path": "/resolucion-dpi-codigos-de-barras-y-formatos/nivel-oscuridad-density-darkness-envios-ebay-pirate-ship-usps/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "nivel oscuridad density darkness envios ebay pirate ship usps",
   "title": "Configurar Oscuridad (Density / Darkness) generando Guías en eBay y Pirate Ship",
-  "seoTitle": "Configurar Oscuridad (Density / Darkness) generando Guías en eBay y Pirate Ship | DespachoListo.com",
-  "metaDescription": "Guía operativa sobre Configurar Oscuridad (Density / Darkness) generando Guías en eBay y Pirate Ship. Pasos prácticos para Rollo, MUNBYN, KNAON, etiquetas 4×6, balanzas y despacho e-commerce.",
-  "excerpt": "Tutorial práctico sobre Configurar Oscuridad (Density / Darkness) generando Guías en eBay y Pirate Ship: guía técnica y operativa sobre configurar oscuridad (density / darkness) generando guías en ebay y pirate ship, explicando compatibilidad real y configuración.",
-  "quickAnswer": "Para aplicar correctamente Configurar Oscuridad (Density / Darkness) generando Guías en eBay y Pirate Ship, verifica tu formato de salida exacto (4×6 pulgadas / 100×150 mm), elige el método de conexión adecuado (USB, Bluetooth o Wi-Fi AirPrint) y utiliza etiquetas fan-fold o en rollo sin DRM. Esta guía técnica y operativa sobre configurar oscuridad (density / darkness) generando guías en ebay y pirate ship, explicando compatibilidad real y configuración optimiza Rollo, MUNBYN y KNAON bajando el costo por cada 100 envíos a ~US$ 1.80.",
+  "seoTitle": "Configurar Oscuridad (Density / Darkness) generando Guías en eBay y Pirate Ship | despacholisto.com",
+  "metaDescription": "Ajusta Density / Darkness para guías USPS en eBay y Pirate Ship: evita errores de lectura en códigos IMpb y configura impresoras 4×6 paso a paso.",
+  "excerpt": "Configura el nivel exacto de oscuridad (Density / Darkness) al generar guías USPS en eBay y Pirate Ship, evitando el ensanchamiento de barras en el código IMpb y rechazos en oficina postal.",
+  "quickAnswer": "Al generar guías **USPS** en **eBay** y **Pirate Ship**, activa el formato **4×6\" Thermal**, desactiva el tramado de imagen y ajusta **Density / Darkness** en nivel medio (**55 %–60 %**). Así evitas el ensanchamiento térmico en las barras finas del código **IMpb** y aseguras escaneo instantáneo en mostrador.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial e-commerce fulfillment photography, Three-quarter editorial product angle from slightly above on a packing desk (50mm lens): macro studio photograph of high-contrast barcode stripes printed cleanly on a matte thermal label, alongside kraft bubble mailers, honeycomb packing paper and isopropyl cleaning pens, directional studio lamp illumination with authentic contrast. Clean geometric barcode stripes only, no readable letters, no brand logos, no watermarks.",
+    "prompt": "Close inspection angle highlighting materials, latches and finish: realistic scene illustrating 'Configurar Oscuridad (Density / Darkness) generando Guías en eBay y Pirate Ship' (nivel oscuridad density darkness envios ebay pirate ship usps) for despacholisto.com, featuring equipment in warm sand beige with matte black hardware, on a warm walnut table beside a sunlit window, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Configurar Oscuridad (Density / Darkness) generando Guías en eBay y Pirate Ship"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Configurar Oscuridad (Density / Darkness) generando Guías en eBay y Pirate Ship** evita retrasos en paquetería, códigos ilegibles, atascos de etiquetas y gastos innecesarios por envío. En **DespachoListo.com** elaboramos esta **guía técnica y operativa sobre configurar oscuridad (density / darkness) generando guías en ebay y pirate ship, explicando compatibilidad real y configuración** aplicada a impresoras térmicas **Rollo, MUNBYN y KNAON**, etiquetas **4×6**, portarrollos y balanzas digitales disponibles en **Amazon Estados Unidos**."
+      "text": "Quienes venden en **eBay** y generan etiquetas de **USPS** a través de **Pirate Ship** se enfrentan a un código de barras particularmente exigente: el **IMpb (Intelligent Mail package barcode)** en la base de la etiqueta 4×6. Si tu impresora tiene el parámetro **Density / Darkness** demasiado alto, las barras negras cercanas se ensanchan por exceso de calor (\"bleeding\") y los escáneres de mostrador o las máquinas clasificadoras de USPS rechazan el rastreo automático, obligando al empleado postal a teclear los 22 dígitos a mano."
     },
     {
       "type": "h2",
-      "text": "Claves operativas: Configurar Oscuridad (Density / Darkness) generando Guías en eBay y Pirate Ship"
+      "text": "Particularidades de las guías USPS generadas en eBay y Pirate Ship"
     },
     {
       "type": "p",
-      "text": "En un flujo de e-commerce real, aplicar correctamente esta **guía técnica y operativa sobre configurar oscuridad (density / darkness) generando guías en ebay y pirate ship, explicando compatibilidad real y configuración** impacta tanto en tu velocidad de empaque (minutos ahorrados por cada 100 envíos) como en la tasa de lectura a la primera por los lectores láser de USPS, UPS, FedEx, DHL y Mercado Envíos."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla de estación de despacho antes de imprimir en lote",
-      "text": "Configura siempre el tamaño de página exacto en 4 × 6 pulgadas (101.6 × 152.4 mm), verifica que el papel térmico tenga el recubrimiento mirando hacia el cabezal y realiza una prueba de 1 etiqueta antes de mandar 50 guías seguidas."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica en Rollo, MUNBYN y KNAON (y costo × 100 paquetes)"
+      "text": "Tanto **eBay Labels** como **Pirate Ship** emiten PDFs limpios en formato **4×6 pulgadas**, pero con diferencias sutiles: Pirate Ship incluye bordes de separación marcados y un recuadro superior muy contrastado para Ground Advantage o Priority Mail, mientras que eBay permite añadir información de SKU debajo de la línea de corte. Si tu impresora (**Rollo X1038**, **Rollo X1040**, **MUNBYN 941** o **MUNBYN RW130B**) imprime ese código IMpb con exceso de calor, las barras finas de **0.33 mm** pierden su proporción respecto a los espacios blancos. Para dominar el equilibrio entre contraste y velocidad en tiradas altas, revisa nuestra guía sobre cómo [mantener negro intenso a 150 mm/s en cien guías por hora](/resolucion-dpi-codigos-de-barras-y-formatos/negro-intenso-a-150mms-velocidad-constante-cien-guias-hora/) y explora el [hub de resolución DPI y códigos de barras](/resolucion-dpi-codigos-de-barras-y-formatos/)."
     },
     {
       "type": "table",
-      "caption": "Matriz técnica aplicada a Configurar Oscuridad (Density / Darkness) generando Guías en eBay y Pirate Ship",
       "headers": [
-        "Marca y Modelo",
-        "Volumen y Conexión Celular / PC",
-        "Etiquetas Aceptadas (Rollo / Fan-Fold)",
-        "Costo / 100 Paquetes"
+        "Plataforma / Servicio USPS",
+        "Elemento más sensible al calor",
+        "Ajuste óptimo de Density / Darkness",
+        "Efecto de exceso de calor"
       ],
       "rows": [
         [
-          "**Rollo ([X1040 Wireless](/resenas-impresoras-termicas-4x6/rollo-wireless-x1040-impresora-termica-wifi-airprint-resena/) / X1038 USB)**",
-          "30 a +400/día · Wi-Fi AirPrint nativo o USB estable",
-          "Ranura trasera abierta: Fan-Fold o rollos con portarrollos externo",
-          "US$ 1.50 – US$ 2.40"
+          "Pirate Ship (USPS Ground Advantage)",
+          "Código IMpb inferior + recuadro superior \"G\"",
+          "Medio (55 % – 60 % en driver)",
+          "Sangrado de barras finas en el código postal de destino"
         ],
         [
-          "**MUNBYN ([941 USB](/resenas-impresoras-termicas-4x6/munbyn-realwriter-941-itpp941-impresora-termica-usb-resena/) / [RW130B BT](/resenas-impresoras-termicas-4x6/munbyn-rw130b-bluetooth-impresora-termica-resena/) / 941P)**",
-          "10 a 150/día · Bluetooth App móvil + USB (203 / 300 DPI)",
-          "Fan-Fold y rollo externo (bandeja interna en ITPP129)",
-          "US$ 1.60 – US$ 2.50"
+          "Pirate Ship (Priority Mail / Cubic)",
+          "Bloque negro \"P\" y líneas divisorias horizontales",
+          "Medio (50 % – 60 % en driver)",
+          "El cabezal arrastra calor extra tras imprimir el cuadro negro \"P\""
         ],
         [
-          "**KNAON ([Y812BT Bluetooth](/resenas-impresoras-termicas-4x6/knaon-y812bt-bluetooth-impresora-termica-economica-resena/))**",
-          "1 a 45/día · Bluetooth (App) + USB/USB-C económico",
-          "Fan-Fold trasero y rollo externo con soporte universal",
-          "US$ 1.60 – US$ 2.50"
-        ],
-        [
-          "**Comparativa vs Hoja Carta Inkjet/Láser**",
-          "Requiere recortar, alinear y sellar con cinta encima",
-          "Hojas 8.5×11\" + cartuchos de tinta o tóner",
-          "US$ 10.00 – US$ 18.00"
+          "eBay Labels (USPS + nota SKU)",
+          "Texto de SKU inferior y código de barras principal",
+          "Medio (55 % – 65 % en driver)",
+          "Números pequeños del número de rastreo poco claros"
         ]
-      ]
+      ],
+      "caption": "Calibración recomendada de Density / Darkness para guías USPS en eBay y Pirate Ship"
     },
     {
       "type": "h2",
-      "text": "Procedimiento paso a paso: Configurar Oscuridad (Density / Darkness) generando Guías en eBay y Pirate Ship"
+      "text": "Pasos para configurar eBay, Pirate Ship y tu driver sin rechazos postales"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Revisa tu modelo de impresora, conexión y formato de etiqueta",
-          "text": "Confirma si tu equipo conecta por USB, Bluetooth (mediante app puente) o Wi-Fi AirPrint nativo, y si alimentas desde pila plegada fan-fold o desde un portarrollos externo."
+          "name": "Selecciona \"4×6 Thermal\" dentro de la plataforma",
+          "text": "En **Pirate Ship** ve a *Settings > General > Label Format* y elige **4×6\" Thermal Label**. En **eBay**, antes de comprar la etiqueta, cambia el formato de página de *8.5×11\"* a **4×6\"**."
         },
         {
-          "name": "Aplica el ajuste técnico recomendado sin forzar el hardware",
-          "text": "Implementa paso a paso esta guía técnica y operativa sobre configurar oscuridad (density / darkness) generando guías en ebay y pirate ship, explicando compatibilidad real y configuración, verificando escala al 100 % (sin 'Ajustar a página' si el PDF ya es 4×6\") y contraste de código de barras."
+          "name": "Desactiva el suavizado y ajusta la oscuridad a nivel medio",
+          "text": "En el controlador de tu impresora, coloca **Darkness** en un rango medio (**7 a 9 de 15**) y asegúrate de que el modo de color/gráficos esté en **B&W / Threshold** para que las líneas del código IMpb no tengan bordes grises."
         },
         {
-          "name": "Valida pesaje, pegado y escaneo antes de entregar al courier",
-          "text": "Pesa el paquete sellado con Tara/Hold, pega la etiqueta térmica en zona plana (sin doblar las barras por la esquina ni cubrirlas con cinta transparente) y escanea un código de prueba con la cámara del celular."
+          "name": "Verifica la orientación al embalar artículos pesados o irregulares",
+          "text": "Si despachas cajas firmes con botellas o productos pesados, coloca el código IMpb siempre en la cara superior plana; consulta nuestras pautas para [embalar artículos pesados con caja firme](/resolucion-dpi-codigos-de-barras-y-formatos/formatos-3x2-y-2x3-inventario-preparacion-segura-botellas-articulos-pesados/)."
+        },
+        {
+          "name": "Haz la prueba del reflejo y escaneo antes de cerrar el buzón",
+          "text": "Inclina la etiqueta bajo la luz: si las barras muestran un brillo plástico derretido o parecen \"hinchadas\", baja un nivel de densidad antes de imprimir el resto del lote de **eBay**."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes al etiquetar y despachar que debes evitar"
+      "text": "Mantenimiento de contraste en envíos diarios con USPS"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Cubrir la etiqueta térmica con cinta adhesiva:** la reacción del pegamento con el papel térmico borra el código de barras en pocos días; utiliza etiquetas impermeables y pégalas directamente limpiando el cabezal según nuestra **[guía de limpieza IPA](/calibracion-mantenimiento-y-fallas/como-limpiar-el-cabezal-de-impresora-termica-lineas-blancas/)**.",
-        "**Imprimir guías de Shopify o Mercado Libre en formato carta sin recortar:** activa siempre la salida `4×6` nativa revisando la **[guía de configuración en plataformas](/configuracion-shopify-amazon-y-couriers/configurar-etiquetas-4x6-en-shopify-amazon-y-mercado-envios/)**.",
-        "**Dejar el rollo suelto rodando sobre la mesa:** evita jalones y etiquetas torcidas utilizando pilas fan-fold o un **[portarrollos dual 2-en-1](/etiquetas-termicas-y-portarrollos/mejores-portarrollos-externos-para-rollo-munbyn-y-knaon/)**."
-      ]
+      "type": "p",
+      "text": "Las etiquetas de **USPS** suelen pasar por múltiples cintas transportadoras y lectores láser que exigen un negro sólido pero nítido. Usar etiquetas térmicas de buena calidad con recubrimiento protector resistente al roce —junto con un ajuste moderado de **Darkness**— evita que el código de barras se borre por fricción contra otras cajas o pierda legibilidad antes de llegar al comprador final."
+    },
+    {
+      "type": "callout",
+      "variant": "etiqueta",
+      "text": "El recuadro negro sólido con la letra \"G\" o \"P\" en la esquina superior izquierda de las etiquetas USPS absorbe mucha energía térmica. Si imprimes en papel muy fino con Density alto, esa zona puede arrugarse ligeramente; mantener la densidad entre 50 % y 60 % evita ese efecto.",
+      "title": "Por qué el cuadro superior de USPS delata el exceso de calor"
     },
     {
       "type": "cta",
-      "text": "¿Necesitas elegir impresora 4×6, etiquetas, portarrollos o balanza para tu tienda hoy? Pregúntale gratis a nuestro Asesor IA."
+      "text": "¿Necesitas una impresora térmica 4×6 compatible al 100 % con Pirate Ship y eBay, o paquetes de etiquetas fan-fold resistentes al roce? Pregunta a nuestro Asesor IA o revisa la disponibilidad actual en las tarjetas de Amazon integradas."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Configurar Oscuridad (Density / Darkness) generando Guías en eBay y Pirate Ship sirve igual para Rollo, MUNBYN y KNAON?",
-      "a": "Sí. Aunque varíe la app Bluetooth o el driver USB de cada fabricante, las impresoras térmicas directas 4×6 comparten principios estándar de calibración, contraste, tamaño 101.6 × 152.4 mm y alimentación trasera sin DRM."
+      "q": "¿Por qué el escáner de USPS no lee mi código de barras aunque se vea bien negro?",
+      "a": "El exceso de oscuridad (Density) provoca que el calor se expanda ligeramente hacia los lados (bleeding), reduciendo el espacio blanco entre las barras del código IMpb de USPS y dificultando la lectura del escáner óptico. Bajando un punto la densidad se resuelve al instante."
     },
     {
-      "q": "¿Cuántas etiquetas rinde un paquete de 500 o caja de 4,000 y cuánto cuesta cada 100 paquetes?",
-      "a": "Un paquete de 500 cubre 500 envíos (unos US$ 2.10–2.60 cada 100 paquetes) y una caja de 4,000 baja el costo a US$ 1.30–1.70 cada 100 paquetes, ahorrando hasta un 85 % frente a impresoras de tinta."
+      "q": "¿Pirate Ship y eBay son compatibles de forma nativa con impresoras térmicas 4×6?",
+      "a": "Sí. Ambas plataformas generan PDFs estándar en 4×6 pulgadas compatibles directamente con Rollo, MUNBYN y KNAON sin necesidad de software intermedio ni conversiones manuales, siempre que actives la opción \"4×6 Thermal\" en sus ajustes."
     },
     {
-      "q": "¿Dónde consultar precios de equipos y accesorios relacionados en Amazon?",
-      "a": "En las tarjetas de producto integradas en esta página puedes consultar disponibilidad y precio actualizado en Amazon Estados Unidos (amazon.com) y Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "USPS Packaging & Label Placement Standards",
-      "url": "https://pe.usps.com/"
+      "q": "¿Qué ajuste de Darkness funciona mejor en la mayoría de etiquetas de Pirate Ship?",
+      "a": "Un nivel medio (alrededor del 55 % o nivel 8 en escala de 15) a 150 mm/s suele ser el punto óptimo para obtener un negro sólido en el cuadro superior de Priority o Ground Advantage sin deformar las barras inferiores."
     }
   ],
   "related": [
-    "/resolucion-dpi-codigos-de-barras-y-formatos/",
-    "/resolucion-dpi-codigos-de-barras-y-formatos/etiquetas-estrechas-2x1-fnsku-preparacion-paquetes-nacionales-ruta-internacional/",
-    "/resolucion-dpi-codigos-de-barras-y-formatos/etiquetas-estrechas-2x1-fnsku-resguardo-insumos-sombra-ambiente-seco/",
-    "/resolucion-dpi-codigos-de-barras-y-formatos/etiquetas-estrechas-2x1-fnsku-identificacion-estantes-bodega-codigos-internos/"
+    "/resolucion-dpi-codigos-de-barras-y-formatos/formatos-3x2-y-2x3-inventario-adaptacion-mesas-plegables-estudio-propio/",
+    "/resolucion-dpi-codigos-de-barras-y-formatos/formatos-3x2-y-2x3-inventario-proteccion-electrica-regletas-voltaje-estable/",
+    "/resolucion-dpi-codigos-de-barras-y-formatos/formatos-3x2-y-2x3-inventario-preparacion-segura-botellas-articulos-pesados/",
+    "/resolucion-dpi-codigos-de-barras-y-formatos/negro-intenso-a-150mms-velocidad-constante-cien-guias-hora/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/nivel-oscuridad-density-darkness-envios-ebay-pirate-ship-usps.webp"
 }

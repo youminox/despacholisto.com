@@ -3,163 +3,129 @@
   "pillar": "configuracion-shopify-amazon-y-couriers",
   "path": "/configuracion-shopify-amazon-y-couriers/",
   "isPillar": true,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "configurar etiquetas 4x6 shopify amazon fba mercado envios etsy usps ups",
   "title": "Configuración de Etiquetas 4×6 en Shopify, Amazon FBA, Mercado Envíos, Etsy y Couriers",
-  "seoTitle": "Configuración de Etiquetas 4×6 en Shopify, Amazon FBA, Mercado Envíos, Etsy y Couriers | DespachoListo.com",
-  "metaDescription": "Guía completa sobre ajustes exactos para generar PDFs nativos de 4×6 pulgadas (101.6 × 152.4 mm) o recortar formatos hoja carta 8.5×11 en Shopify, Seller Central, Mercado Libre, eBay, ShipStation, Pirate Ship, USPS y UPS. Compara Rollo, MUNBYN y KNAON por volumen, conexión y costo cada 100 paquetes en Amazon EE. UU.",
-  "excerpt": "Explora las 140 guías sobre ajustes exactos para generar PDFs nativos de 4×6 pulgadas (101.6 × 152.4 mm) o recortar formatos hoja carta 8.5×11 en Shopify, Seller Central, Mercado Libre, eBay, ShipStation, Pirate Ship, USPS y UPS con comparativas, etiquetas compatibles y accesorios.",
-  "quickAnswer": "En esta sección reunimos 140 guías especializadas sobre ajustes exactos para generar PDFs nativos de 4×6 pulgadas (101.6 × 152.4 mm) o recortar formatos hoja carta 8.5×11 en Shopify, Seller Central, Mercado Libre, eBay, ShipStation, Pirate Ship, USPS y UPS. Comparamos equipos de Rollo, MUNBYN y KNAON según pedidos diarios, conexión desde celular o computadora, etiquetas en rollo o plegadas y costo por 100 paquetes en Amazon EE. UU.",
-  "readingMinutes": 8,
+  "seoTitle": "Configuración de Etiquetas 4×6 en Shopify, Amazon FBA, Mercado Envíos, Etsy y Couriers | despacholisto.com",
+  "metaDescription": "Configura etiquetas 4×6 en Shopify, Amazon FBA, Mercado Envíos, Etsy y Pirate Ship: ajustes PDF vs ZPL, 300 DPI para FNSKU y recorte exacto.",
+  "excerpt": "Cómo configurar etiquetas térmicas 4×6 en Shopify, Amazon Seller Central FBA, Mercado Envíos, Etsy y Pirate Ship: ajustes PDF vs ZPL, resolución para FNSKU y recorte automático.",
+  "quickAnswer": "Para imprimir sin recortes en **Shopify**, **Etsy**, **Pirate Ship**, **Amazon FBA** o **Mercado Envíos**, cambia el formato de salida de Carta/A4 a **4×6 Thermal (100×150 mm)** dentro de los ajustes de cada plataforma. Usa **203 DPI** para guías de envío y **300 DPI** cuando generes códigos pequeños **FNSKU**.",
+  "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial e-commerce fulfillment photography, Three-quarter editorial product angle from slightly above on a packing desk (50mm lens): modern laptop screen showing a clean shipping dashboard layout next to a thermal 4x6 printer ejecting a crisp parcel label, alongside kraft bubble mailers, honeycomb packing paper and isopropyl cleaning pens, directional studio lamp illumination with authentic contrast. Clean geometric barcode stripes only, no readable letters, no brand logos, no watermarks.",
+    "prompt": "Candid real-world household usage perspective in bright natural morning light: realistic scene illustrating 'Configuración de Etiquetas 4×6 en Shopify, Amazon FBA, Mercado Envíos, Etsy y Couriers' (configurar etiquetas 4x6 shopify amazon fba mercado envios etsy usps ups) for despacholisto.com, featuring equipment in arctic white with warm stone-gray details, beside a neat storage shelf in a sunlit modern room, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Configuración de Etiquetas 4×6 en Shopify, Amazon FBA, Mercado Envíos, Etsy y Couriers"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Bienvenido al hub especializado de **Configuración de Etiquetas 4×6 en Shopify, Amazon FBA, Mercado Envíos, Etsy y Couriers** en **DespachoListo.com**. Aquí reunimos nuestras **140 guías especializadas** sobre **ajustes exactos para generar PDFs nativos de 4×6 pulgadas (101.6 × 152.4 mm) o recortar formatos hoja carta 8.5×11 en Shopify, Seller Central, Mercado Libre, eBay, ShipStation, Pirate Ship, USPS y UPS**, organizadas sin canibalización para ayudarte a equipar tu estación de envíos al mejor precio en **Amazon Estados Unidos (`amazon.com`)** o **Amazon España (`amazon.es`)**."
-    },
-    {
-      "type": "p",
-      "text": "Tanto si quieres revisar la **[comparativa Rollo vs MUNBYN vs KNAON](/comparativas-impresoras-de-etiquetas/rollo-vs-munbyn-vs-knaon-cual-elegir-segun-volumen-y-conexion/)**, analizar la **[Rollo Wireless X1040 Wi-Fi AirPrint](/resenas-impresoras-termicas-4x6/rollo-wireless-x1040-impresora-termica-wifi-airprint-resena/)**, calcular **[cuánto cuesta etiquetar 100 paquetes](/costos-y-rentabilidad-por-100-paquetes/cuanto-cuesta-etiquetar-100-paquetes-termica-4x6-vs-tinta/)** o elegir **[etiquetas en rollo vs plegadas fan-fold](/etiquetas-en-rollo-vs-plegadas-fanfold/etiquetas-en-rollo-vs-plegadas-fanfold-que-acepta-cada-impresora/)**, cada guía incluye datos verificados de compatibilidad y ahorro."
+      "text": "Descargar una guía desde **Mercado Envíos**, **Amazon Seller Central** o **Shopify** y enviarla directo a la impresora térmica suele terminar en una etiqueta diminuta o girada en horizontal si la plataforma exporta en formato Carta A4 por defecto. Ajustar una sola vez el perfil de salida en cada portal convierte tu flujo de despacho en un clic directo."
     },
     {
       "type": "h2",
-      "text": "Qué analizamos en Configuración de Etiquetas 4×6 en Shopify, Amazon FBA, Mercado Envíos, Etsy y Couriers"
+      "text": "Ajuste nativo 4×6 en Shopify Shipping, Etsy y Pirate Ship"
     },
     {
       "type": "p",
-      "text": "En cada una de las **140 guías** de este silo detallamos los 4 pilares operativos de una estación de despacho rentable: **1) Volumen diario de paquetes** (1–15, 20–80 o +100/día); **2) Tipo de conexión** (USB, Bluetooth con app o Wi-Fi AirPrint nativo desde celular y PC); **3) Formato de etiquetas aceptadas** (rollo interno/externo o plegadas *fan-fold* con portarrollos); y **4) Costo exacto cada 100 paquetes** más balanzas y embalaje compatible."
+      "text": "En **Shopify**, **Etsy** y **Pirate Ship**, el cambio es inmediato: dentro de *Configuración -> Envío y entrega* (o preferencias de impresión en Pirate Ship), selecciona **4 × 6 pulgadas (Impresora térmica)** en lugar de Carta 8.5×11. De ese modo, el PDF generado ya llega recortado a **101.6 × 152.4 mm** listo para enviarse por USB, Bluetooth o AirPrint. Puedes revisar el flujo completo de [guías en eBay y Pirate Ship desde iPhone](/configuracion-shopify-amazon-y-couriers/guias-fba-seller-central-envios-ebay-pirate-ship-usps/) para imprimir sin pasar por computadora."
     },
     {
       "type": "table",
-      "caption": "Guías principales en Configuración de Etiquetas 4×6 en Shopify, Amazon FBA, Mercado Envíos, Etsy y Couriers",
       "headers": [
-        "Guía / Comparativa de Etiquetado y Despacho",
-        "Enlace Directo"
+        "Plataforma / Courier",
+        "Formato nativo recomendado",
+        "Resolución ideal",
+        "Ajuste previo obligatorio"
       ],
       "rows": [
         [
-          "Cómo Configurar Etiquetas Térmicas 4×6 en Shopify, Amazon Seller Central y Mercado Envíos",
-          "[Ver guía completa](/configuracion-shopify-amazon-y-couriers/configurar-etiquetas-4x6-en-shopify-amazon-y-mercado-envios/)"
+          "Shopify Shipping / Etsy",
+          "PDF 4×6 Térmico",
+          "203 DPI",
+          "Cambiar formato de etiqueta de 8.5×11\" a 4×6\" en Ajustes de Envío"
         ],
         [
-          "Cambiar Formato a 4×6 en Shopify Shipping en Equipos Wi-Fi AirPrint sin Apps Puente",
-          "[Ver guía completa](/configuracion-shopify-amazon-y-couriers/salida-nativa-shopify-shipping-equipos-inalambricos-sin-apps-puente/)"
+          "Amazon Seller Central (FBA)",
+          "PDF 4×6 cajas / FNSKU individual",
+          "203 DPI (cajas) / 300 DPI (FNSKU)",
+          "Elegir \"Impresión térmica\" en flujo de envío y usar 300 DPI en códigos pequeños"
         ],
         [
-          "Cambiar Formato a 4×6 en Shopify Shipping utilizando Aplicaciones Móviles Bluetooth de Diseño",
-          "[Ver guía completa](/configuracion-shopify-amazon-y-couriers/salida-nativa-shopify-shipping-aplicacion-movil-diseno-bluetooth-practica/)"
+          "Mercado Envíos",
+          "PDF (a veces 2 por hoja) o ZPL",
+          "203 DPI",
+          "Seleccionar etiqueta térmica en preferencias o recortar en PDF/ZPL"
         ],
         [
-          "Cambiar Formato a 4×6 en Shopify Shipping con Impresoras Económicas de Arranque Rápido",
-          "[Ver guía completa](/configuracion-shopify-amazon-y-couriers/salida-nativa-shopify-shipping-modelos-arranque-economicos-bajo-costo/)"
-        ],
-        [
-          "Cambiar Formato a 4×6 en Shopify Shipping para Tiendas Shopify con Flujo Ordenado",
-          "[Ver guía completa](/configuracion-shopify-amazon-y-couriers/salida-nativa-shopify-shipping-tiendas-shopify-flujo-ordenado-diario/)"
-        ],
-        [
-          "Cambiar Formato a 4×6 en Shopify Shipping al Procesar Etiquetas de Mercado Envíos",
-          "[Ver guía completa](/configuracion-shopify-amazon-y-couriers/salida-nativa-shopify-shipping-guias-mercado-envios-descarga-rapida/)"
-        ],
-        [
-          "Cambiar Formato a 4×6 en Shopify Shipping en Operación de Amazon Seller y Etsy",
-          "[Ver guía completa](/configuracion-shopify-amazon-y-couriers/salida-nativa-shopify-shipping-vendedores-amazon-seller-artisan-etsy/)"
-        ],
-        [
-          "Cambiar Formato a 4×6 en Shopify Shipping Operando Directamente desde Teléfono Inteligente",
-          "[Ver guía completa](/configuracion-shopify-amazon-y-couriers/salida-nativa-shopify-shipping-operando-directo-telefono-inteligente-mano/)"
-        ],
-        [
-          "Cambiar Formato a 4×6 en Shopify Shipping en Computadoras MacBook con macOS",
-          "[Ver guía completa](/configuracion-shopify-amazon-y-couriers/salida-nativa-shopify-shipping-computadoras-apple-macbook-silicon-actuales/)"
-        ],
-        [
-          "Cambiar Formato a 4×6 en Shopify Shipping desde Google Chrome y Drivers Windows",
-          "[Ver guía completa](/configuracion-shopify-amazon-y-couriers/salida-nativa-shopify-shipping-navegador-google-chrome-drivers-windows/)"
-        ],
-        [
-          "Cambiar Formato a 4×6 en Shopify Shipping Asegurando Lectura Limpia en Paquetería",
-          "[Ver guía completa](/configuracion-shopify-amazon-y-couriers/salida-nativa-shopify-shipping-lectura-limpia-escaner-paqueteria-estandar/)"
-        ],
-        [
-          "Configurar Guías y FNSKU en Amazon Seller Central en Escritorio Fijo con Cable Directo",
-          "[Ver guía completa](/configuracion-shopify-amazon-y-couriers/guias-fba-seller-central-escritorio-fijo-cableado-directo-estable/)"
-        ],
-        [
-          "Configurar Guías y FNSKU en Amazon Seller Central en Equipos Modernos de Oficina Activa",
-          "[Ver guía completa](/configuracion-shopify-amazon-y-couriers/guias-fba-seller-central-familias-principales-novecientos-ciento-treinta/)"
-        ],
-        [
-          "Configurar Guías y FNSKU en Amazon Seller Central vía FlashLabel en Celulares iOS y Android",
-          "[Ver guía completa](/configuracion-shopify-amazon-y-couriers/guias-fba-seller-central-flashlabel-celulares-ios-android-bluetooth/)"
-        ],
-        [
-          "Configurar Guías y FNSKU en Amazon Seller Central al Despachar WooCommerce y TikTok Shop",
-          "[Ver guía completa](/configuracion-shopify-amazon-y-couriers/guias-fba-seller-central-despachos-woocommerce-tiktok-shop-activos/)"
-        ],
-        [
-          "Configurar Guías y FNSKU en Amazon Seller Central generando Guías en eBay y Pirate Ship",
-          "[Ver guía completa](/configuracion-shopify-amazon-y-couriers/guias-fba-seller-central-envios-ebay-pirate-ship-usps/)"
+          "Pirate Ship / USPS / UPS",
+          "PDF 4×6 o ZPL directo",
+          "203 DPI",
+          "Activar \"4×6 Thermal Label\" en Settings -> Label Format"
         ]
-      ]
+      ],
+      "caption": "Configuración de salida térmica 4×6 por plataforma de venta y courier"
+    },
+    {
+      "type": "h2",
+      "text": "Amazon Seller Central: guías de caja vs códigos FNSKU de 300 DPI"
+    },
+    {
+      "type": "p",
+      "text": "Dentro de **Amazon Seller Central**, conviene distinguir dos archivos distintos: las etiquetas de envío de caja (**4×6** estándar de UPS/FedEx) y los códigos de producto **FNSKU** que van sobre cada unidad. Para guías de caja basta cualquier equipo de **203 DPI**; sin embargo, al imprimir etiquetas **FNSKU** pequeñas (como **2.25 × 1.25 pulgadas**) con texto denso, una impresora de **300 DPI** como **MUNBYN 941P** evita rechazos en los escáneres de bodega FBA. Consulta cómo configurar ambos flujos en la guía de [Seller Central con impresoras modernas de oficina](/configuracion-shopify-amazon-y-couriers/guias-fba-seller-central-familias-principales-novecientos-ciento-treinta/)."
     },
     {
       "type": "callout",
       "variant": "etiqueta",
-      "title": "Regla Práctica Antes de Comprar Impresora Térmica 4×6 en Amazon",
-      "text": "Evita modelos con chip propietario DRM que te obligan a pagar hasta US$ 7 cada 100 etiquetas. Tanto Rollo como MUNBYN y KNAON aceptan etiquetas térmicas estándar 4×6 (rollo o fan-fold), logrando un costo de US$ 1.30 a US$ 2.60 por cada 100 paquetes sin gastar un centavo en tinta."
+      "text": "El formato PDF 4×6 es universal y fácil de previsualizar en cualquier dispositivo; el lenguaje ZPL envía instrucciones vectoriales directas a impresoras compatibles (como Zebra o drivers emulados) para lograr máxima velocidad y nitidez en altos volúmenes.",
+      "title": "Diferencia práctica entre formato PDF y lenguaje ZPL"
     },
     {
       "type": "h2",
-      "text": "Cómo acertar con tu equipo en 3 pasos rápidos"
+      "text": "Recorte y orientación en PDF/ZPL para Mercado Envíos y couriers"
     },
     {
-      "type": "ol",
+      "type": "steps",
       "items": [
-        "**Ajusta la marca al volumen y dispositivos:** para 1–45 envíos/día con celular o PC destaca **[KNAON Y812BT](/resenas-impresoras-termicas-4x6/knaon-y812bt-bluetooth-impresora-termica-economica-resena/)**; de 10 a 150 envíos/día brillan **[MUNBYN 941 USB](/resenas-impresoras-termicas-4x6/munbyn-realwriter-941-itpp941-impresora-termica-usb-resena/)** y **[RW130B Bluetooth](/resenas-impresoras-termicas-4x6/munbyn-rw130b-bluetooth-impresora-termica-resena/)**; y para imprimir directo por AirPrint o alto volumen continuo lidera **[Rollo Wireless X1040](/resenas-impresoras-termicas-4x6/rollo-wireless-x1040-impresora-termica-wifi-airprint-resena/)**.",
-        "**Elige etiquetas plegadas (fan-fold) o añade portarrollos:** recuerda que Rollo, MUNBYN 941/130B y KNAON cargan las etiquetas por atrás; si usas rollos, añade un **[portarrollos externo dual 2-en-1](/etiquetas-termicas-y-portarrollos/mejores-portarrollos-externos-para-rollo-munbyn-y-knaon/)**.",
-        "**Completa tu estación con balanza y sobres ligeros:** evita ajustes postales pesando cajas grandes con la **[Accuteck ShipPro W-8580](/balanzas-digitales-para-envios/accuteck-shippro-w8580-balanza-digital-110-lb-resena/)** de pantalla externa."
+        {
+          "name": "Activa el modo etiqueta térmica en tu panel",
+          "text": "En **Mercado Envíos** (Configuración de ventas -> Preferencias de impresión), elige salida **Térmica / ZPL o PDF 10×15 cm** para evitar archivos tamaño A4 con dos guías por página. Si usas archivos mixtos, revisa el tutorial de [ajuste PDF/ZPL en Mercado Envíos según tu tipo de carga](/configuracion-shopify-amazon-y-couriers/ajuste-pdf-zpl-mercado-envios-bandeja-interna-frente-ranura-posterior/)."
+        },
+        {
+          "name": "Usa la herramienta de recorte instantáneo si el courier entrega A4",
+          "text": "Cuando un transportista local solo entrega PDF en hoja completa, utiliza la función *Snapshot / Instantánea* de Adobe Acrobat o la app de MUNBYN/Rollo para encuadrar la guía y enviarla a 4×6."
+        },
+        {
+          "name": "Guarda un perfil de impresión dedicado",
+          "text": "En Windows o Mac, crea un ajuste preestablecido llamado **Etiqueta 4×6** con escala al **100 %** para no reconfigurar márgenes en cada jornada."
+        }
       ]
     },
     {
       "type": "cta",
-      "text": "¿No sabes si elegir Rollo, MUNBYN o KNAON para tu tienda? Pregúntale ahora mismo a nuestro Asesor de Despacho IA."
+      "text": "Verifica qué impresoras son compatibles con tu plataforma en las tarjetas de Amazon de esta página, o consulta al Asesor IA de despacholisto.com para resolver ajustes de Shopify, FBA o Mercado Envíos."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué marcas comparamos en Configuración de Etiquetas 4×6 en Shopify, Amazon FBA, Mercado Envíos, Etsy y Couriers?",
-      "a": "Evaluamos principalmente Rollo (X1038 USB y X1040 Wireless AirPrint), MUNBYN (RealWriter 941 USB, RW130B/RW402B Bluetooth, 941P 300 DPI, RW401AP Wi-Fi y 129B bandeja interna) y KNAON (Y812BT/Y813BT), contrastadas frente a JADENS, NELKO, Brother QL-1110NWB, DYMO 5XL y Zebra."
+      "q": "¿Mercado Envíos funciona directamente con impresoras térmicas 4×6?",
+      "a": "Sí. En la configuración de impresión de Mercado Libre / Mercado Envíos puedes cambiar de impresión estándar A4 a impresora térmica (formato PDF 10×15 cm o archivo ZPL) compatible con Rollo, MUNBYN y KNAON."
     },
     {
-      "q": "¿Cuánto cuesta realmente etiquetar 100 paquetes con impresora térmica 4×6?",
-      "a": "Entre US$ 2.10 y US$ 2.60 por cada 100 envíos usando paquetes de 500 etiquetas y entre US$ 1.30 y US$ 1.70 en cajas de 4,000 etiquetas fan-fold. Como imprimen por calor directo, no utilizan cartuchos de tinta ni tóner."
+      "q": "¿Necesito 300 DPI obligatoriamente para imprimir códigos FNSKU de Amazon FBA?",
+      "a": "Los equipos de 203 DPI imprimen códigos FNSKU legibles si el tamaño de etiqueta es adecuado, pero una impresora de 300 DPI como MUNBYN 941P ofrece trazos mucho más definidos en etiquetas pequeñas y evita rechazos de lectura en Amazon FBA."
     },
     {
-      "q": "¿Las fuentes de poder de Amazon EE. UU. funcionan en Perú y Latinoamérica (220V)?",
-      "a": "Sí: la gran mayoría de impresoras térmicas de escritorio Rollo, MUNBYN y KNAON incluyen adaptadores universales multivoltaje (100–240V 50/60 Hz). Solo revisa el formato de enchufe o añade un adaptador plano de clavija."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Best Sellers in Label Printers & Shipping Supplies",
-      "url": "https://www.amazon.com/Best-Sellers-Office-Products-Label-Printers/zgbs/office-products/1069546"
-    },
-    {
-      "label": "USPS Domestic Mail Manual — Barcode & Label Placement Guidelines",
-      "url": "https://pe.usps.com/"
+      "q": "¿Cómo cambio el formato de Pirate Ship de hoja carta a 4×6?",
+      "a": "En Settings -> General -> Label Format de Pirate Ship debes seleccionar la opción 4×6 Thermal Label antes de comprar tus guías de USPS o UPS; las etiquetas futuras se descargarán automáticamente en ese formato."
     }
   ],
   "related": [
-    "/configuracion-shopify-amazon-y-couriers/configurar-etiquetas-4x6-en-shopify-amazon-y-mercado-envios/",
-    "/configuracion-shopify-amazon-y-couriers/salida-nativa-shopify-shipping-equipos-inalambricos-sin-apps-puente/",
-    "/configuracion-shopify-amazon-y-couriers/salida-nativa-shopify-shipping-aplicacion-movil-diseno-bluetooth-practica/",
-    "/configuracion-shopify-amazon-y-couriers/salida-nativa-shopify-shipping-modelos-arranque-economicos-bajo-costo/"
+    "/configuracion-shopify-amazon-y-couriers/guias-fba-seller-central-familias-principales-novecientos-ciento-treinta/",
+    "/configuracion-shopify-amazon-y-couriers/guias-fba-seller-central-envios-ebay-pirate-ship-usps/",
+    "/configuracion-shopify-amazon-y-couriers/guias-fba-seller-central-redes-domesticas-doble-banda-router/",
+    "/configuracion-shopify-amazon-y-couriers/ajuste-pdf-zpl-mercado-envios-bandeja-interna-frente-ranura-posterior/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": "/img/ambiente/cat-configuracion-shopify-amazon-y-couriers.webp"
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/configuracion-shopify-amazon-y-couriers.webp"
 }

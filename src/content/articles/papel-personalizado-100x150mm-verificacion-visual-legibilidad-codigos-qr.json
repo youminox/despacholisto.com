@@ -4,141 +4,114 @@
   "path": "/configuracion-shopify-amazon-y-couriers/papel-personalizado-100x150mm-verificacion-visual-legibilidad-codigos-qr/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "papel personalizado 100x150mm verificacion visual legibilidad codigos qr",
   "title": "Crear Tamaño Personalizado 100×150 mm Revisando Legibilidad de Códigos QR y SKU",
-  "seoTitle": "Crear Tamaño Personalizado 100×150 mm Revisando Legibilidad de Códigos QR y SKU | DespachoListo.com",
-  "metaDescription": "Guía operativa sobre Crear Tamaño Personalizado 100×150 mm Revisando Legibilidad de Códigos QR y SKU. Pasos prácticos para Rollo, MUNBYN, KNAON, etiquetas 4×6, balanzas y despacho e-commerce.",
-  "excerpt": "Tutorial práctico sobre Crear Tamaño Personalizado 100×150 mm Revisando Legibilidad de Códigos QR y SKU: guía técnica y operativa sobre crear tamaño personalizado 100×150 mm revisando legibilidad de códigos qr y sku, explicando compatibilidad real y configuración.",
-  "quickAnswer": "Para aplicar correctamente Crear Tamaño Personalizado 100×150 mm Revisando Legibilidad de Códigos QR y SKU, verifica tu formato de salida exacto (4×6 pulgadas / 100×150 mm), elige el método de conexión adecuado (USB, Bluetooth o Wi-Fi AirPrint) y utiliza etiquetas fan-fold o en rollo sin DRM. Esta guía técnica y operativa sobre crear tamaño personalizado 100×150 mm revisando legibilidad de códigos qr y sku, explicando compatibilidad real y configuración optimiza Rollo, MUNBYN y KNAON bajando el costo por cada 100 envíos a ~US$ 1.80.",
+  "seoTitle": "Crear Tamaño Personalizado 100×150 mm Revisando Legibilidad de Códigos QR y SKU | despacholisto.com",
+  "metaDescription": "Verifica la legibilidad de códigos QR y SKU al crear etiquetas 100×150 mm: ajustes de driver, contraste térmico y errores de escala que debes evitar.",
+  "excerpt": "Aprende a verificar visualmente la legibilidad de códigos QR y SKU en etiquetas de 100×150 mm, evitando errores de escala, tramado gris y exceso de calor en tu impresora térmica.",
+  "quickAnswer": "Para garantizar **códigos QR** y **SKU** nítidos en **100×150 mm**, imprime desde PDF vectorial a **escala 100 %**, desactiva el tramado fotográfico (**Dithering: None**) en el driver y comprueba que existan al menos **3 mm** de margen blanco. Si los módulos se tocan entre sí, reduce la oscuridad térmica en uno o dos niveles.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial e-commerce fulfillment photography, Eye-level realistic e-commerce packing action photograph with authentic natural hands-on framing: ecommerce laptop workspace connected to a 4x6 thermal shipping printer generating courier labels, beside an Accuteck-style digital shipping scale with a coiled LCD screen and corrugated box, directional studio lamp illumination with authentic contrast. Clean geometric barcode stripes only, no readable letters, no brand logos, no watermarks.",
+    "prompt": "Macro texture and build-quality detail shot with shallow depth of field: realistic scene illustrating 'Crear Tamaño Personalizado 100×150 mm Revisando Legibilidad de Códigos QR y SKU' (papel personalizado 100x150mm verificacion visual legibilidad codigos qr) for despacholisto.com, featuring equipment in deep navy blue with satin metallic trim, beside a neat storage shelf in a sunlit modern room, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Crear Tamaño Personalizado 100×150 mm Revisando Legibilidad de Códigos QR y SKU"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Crear Tamaño Personalizado 100×150 mm Revisando Legibilidad de Códigos QR y SKU** evita retrasos en paquetería, códigos ilegibles, atascos de etiquetas y gastos innecesarios por envío. En **DespachoListo.com** elaboramos esta **guía técnica y operativa sobre crear tamaño personalizado 100×150 mm revisando legibilidad de códigos qr y sku, explicando compatibilidad real y configuración** aplicada a impresoras térmicas **Rollo, MUNBYN y KNAON**, etiquetas **4×6**, portarrollos y balanzas digitales disponibles en **Amazon Estados Unidos**."
+      "text": "Un código QR o un SKU minúsculo pueden verse perfectamente nítidos en la pantalla de tu laptop y, sin embargo, resultar ilegibles para el escáner del repartidor tras salir de la impresora térmica. Cuando configuras el tamaño personalizado **100×150 mm**, cualquier error de interpolación de imagen, escala forzada o saturación térmica fusiona los módulos cuadrados del QR y convierte la guía en un paquete retenido o devuelto."
     },
     {
       "type": "h2",
-      "text": "Claves operativas: Crear Tamaño Personalizado 100×150 mm Revisando Legibilidad de Códigos QR y SKU"
+      "text": "Causas frecuentes de pérdida de nitidez en códigos QR y SKU sobre 100×150 mm"
     },
     {
       "type": "p",
-      "text": "En un flujo de e-commerce real, aplicar correctamente esta **guía técnica y operativa sobre crear tamaño personalizado 100×150 mm revisando legibilidad de códigos qr y sku, explicando compatibilidad real y configuración** impacta tanto en tu velocidad de empaque (minutos ahorrados por cada 100 envíos) como en la tasa de lectura a la primera por los lectores láser de USPS, UPS, FedEx, DHL y Mercado Envíos."
+      "text": "El problema más común aparece al imprimir capturas de pantalla PNG de baja resolución o PDFs convertidos con suavizado de fuentes activado (anti-aliasing), lo que genera bordes grises alrededor de cada módulo negro. En impresoras térmicas de **203 DPI** (como **Rollo X1038**, **Rollo X1040** o **MUNBYN ITPP941**), esos píxeles grises se traducen en puntos térmicos intermitentes o manchados que reducen la tolerancia del lector óptico. Para evitarlo, exporta siempre tus guías y etiquetas internas directamente en formato vectorial PDF desde la plataforma de origen, configura el perfil **100×150 mm** a **escala 100 %** y revisa nuestra [guía de configuración multiplataforma para UPS, FedEx y DHL](/configuracion-shopify-amazon-y-couriers/etiquetas-ups-fedex-dhl-operativa-multiplataforma-tienda-virtual-activa/) junto al [hub principal de configuración de couriers](/configuracion-shopify-amazon-y-couriers/)."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Elemento gráfico",
+        "Señal de impresión saludable",
+        "Señal de defecto crítico",
+        "Acción correctiva inmediata"
+      ],
+      "rows": [
+        [
+          "Módulos de código QR / DataMatrix",
+          "Cuadrados bien definidos con separación blanca clara",
+          "Esquinas redondeadas o puntos pegados entre sí",
+          "Reducir Density/Darkness 1–2 niveles o usar dithering \"None\""
+        ],
+        [
+          "Barras verticales Code 128 (SKU)",
+          "Líneas rectas uniformes sin dientes de sierra",
+          "Espacios blancos invadidos o rayas blancas verticales",
+          "Limpiar cabezal térmico y desactivar ajuste de escala"
+        ],
+        [
+          "Tipografía de dirección y SKU (6–8 pt)",
+          "Letras nítidas sin relleno en \"e\", \"a\" o \"8\"",
+          "Ojos de letras cerrados por exceso de calor",
+          "Bajar velocidad a 100 mm/s si imprimes textos muy finos"
+        ]
+      ],
+      "caption": "Criterios de inspección visual rápida para códigos QR y SKU en etiquetas de 100×150 mm"
+    },
+    {
+      "type": "h2",
+      "text": "Protocolo de verificación visual antes de despachar el lote"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Comprueba la zona de silencio (quiet zone):** verifica que alrededor del QR y del código de barras principal exista un margen blanco limpio de al menos **3 mm** sin bordes cortados por el límite de los **100×150 mm**.",
+        "**Activa trama \"Ninguna\" (Halftone: None) en Windows:** obliga al driver a imprimir blanco y negro puro (1 bit) sin tramas de puntos grises en códigos de barras ni textos de SKU.",
+        "**Escanea con la cámara de un celular a 20 cm:** si el teléfono tarda más de un segundo en enfocar o leer un QR de devolución o inventario, repite la prueba bajando un punto la densidad térmica.",
+        "**Evalúa 300 DPI para códigos densos:** si combinas guías **100×150 mm** con etiquetas de inventario muy pequeñas, revisa cómo organizarlo en nuestra guía para [etiquetar estantes de bodega y códigos SKU internos](/configuracion-shopify-amazon-y-couriers/portal-usps-click-n-ship-identificacion-estantes-bodega-codigos-internos/)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Ajuste de resolución y velocidad para lotes mixtos"
+    },
+    {
+      "type": "p",
+      "text": "Cuando alternas guías estándar de mensajería con etiquetas de trazabilidad cargadas de **códigos QR** densos o lotes SKU alfanuméricos largos, la diferencia entre **203 DPI** y **300 DPI** (disponible en modelos como **MUNBYN RealWriter 941P / ITPP941P**) se vuelve evidente en fuentes menores a **7 puntos**. No obstante, incluso en un equipo de **203 DPI** a **150 mm/s**, mantener el tamaño de página exacto de **100×150 mm** y desactivar la compresión de imágenes dentro de tu visor PDF garantiza que cada código de barras supere con holgura las pruebas de lectura en bodega y sucursal."
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Regla de estación de despacho antes de imprimir en lote",
-      "text": "Configura siempre el tamaño de página exacto en 4 × 6 pulgadas (101.6 × 152.4 mm), verifica que el papel térmico tenga el recubrimiento mirando hacia el cabezal y realiza una prueba de 1 etiqueta antes de mandar 50 guías seguidas."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica en Rollo, MUNBYN y KNAON (y costo × 100 paquetes)"
-    },
-    {
-      "type": "table",
-      "caption": "Matriz técnica aplicada a Crear Tamaño Personalizado 100×150 mm Revisando Legibilidad de Códigos QR y SKU",
-      "headers": [
-        "Marca y Modelo",
-        "Volumen y Conexión Celular / PC",
-        "Etiquetas Aceptadas (Rollo / Fan-Fold)",
-        "Costo / 100 Paquetes"
-      ],
-      "rows": [
-        [
-          "**Rollo ([X1040 Wireless](/resenas-impresoras-termicas-4x6/rollo-wireless-x1040-impresora-termica-wifi-airprint-resena/) / X1038 USB)**",
-          "30 a +400/día · Wi-Fi AirPrint nativo o USB estable",
-          "Ranura trasera abierta: Fan-Fold o rollos con portarrollos externo",
-          "US$ 1.50 – US$ 2.40"
-        ],
-        [
-          "**MUNBYN ([941 USB](/resenas-impresoras-termicas-4x6/munbyn-realwriter-941-itpp941-impresora-termica-usb-resena/) / [RW130B BT](/resenas-impresoras-termicas-4x6/munbyn-rw130b-bluetooth-impresora-termica-resena/) / 941P)**",
-          "10 a 150/día · Bluetooth App móvil + USB (203 / 300 DPI)",
-          "Fan-Fold y rollo externo (bandeja interna en ITPP129)",
-          "US$ 1.60 – US$ 2.50"
-        ],
-        [
-          "**KNAON ([Y812BT Bluetooth](/resenas-impresoras-termicas-4x6/knaon-y812bt-bluetooth-impresora-termica-economica-resena/))**",
-          "1 a 45/día · Bluetooth (App) + USB/USB-C económico",
-          "Fan-Fold trasero y rollo externo con soporte universal",
-          "US$ 1.60 – US$ 2.50"
-        ],
-        [
-          "**Comparativa vs Hoja Carta Inkjet/Láser**",
-          "Requiere recortar, alinear y sellar con cinta encima",
-          "Hojas 8.5×11\" + cartuchos de tinta o tóner",
-          "US$ 10.00 – US$ 18.00"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Procedimiento paso a paso: Crear Tamaño Personalizado 100×150 mm Revisando Legibilidad de Códigos QR y SKU"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Revisa tu modelo de impresora, conexión y formato de etiqueta",
-          "text": "Confirma si tu equipo conecta por USB, Bluetooth (mediante app puente) o Wi-Fi AirPrint nativo, y si alimentas desde pila plegada fan-fold o desde un portarrollos externo."
-        },
-        {
-          "name": "Aplica el ajuste técnico recomendado sin forzar el hardware",
-          "text": "Implementa paso a paso esta guía técnica y operativa sobre crear tamaño personalizado 100×150 mm revisando legibilidad de códigos qr y sku, explicando compatibilidad real y configuración, verificando escala al 100 % (sin 'Ajustar a página' si el PDF ya es 4×6\") y contraste de código de barras."
-        },
-        {
-          "name": "Valida pesaje, pegado y escaneo antes de entregar al courier",
-          "text": "Pesa el paquete sellado con Tara/Hold, pega la etiqueta térmica en zona plana (sin doblar las barras por la esquina ni cubrirlas con cinta transparente) y escanea un código de prueba con la cámara del celular."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes al etiquetar y despachar que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Cubrir la etiqueta térmica con cinta adhesiva:** la reacción del pegamento con el papel térmico borra el código de barras en pocos días; utiliza etiquetas impermeables y pégalas directamente limpiando el cabezal según nuestra **[guía de limpieza IPA](/calibracion-mantenimiento-y-fallas/como-limpiar-el-cabezal-de-impresora-termica-lineas-blancas/)**.",
-        "**Imprimir guías de Shopify o Mercado Libre en formato carta sin recortar:** activa siempre la salida `4×6` nativa revisando la **[guía de configuración en plataformas](/configuracion-shopify-amazon-y-couriers/configurar-etiquetas-4x6-en-shopify-amazon-y-mercado-envios/)**.",
-        "**Dejar el rollo suelto rodando sobre la mesa:** evita jalones y etiquetas torcidas utilizando pilas fan-fold o un **[portarrollos dual 2-en-1](/etiquetas-termicas-y-portarrollos/mejores-portarrollos-externos-para-rollo-munbyn-y-knaon/)**."
-      ]
+      "text": "En los controladores térmicos de Windows y macOS, el modo de tramado (Dithering) pensado para fotografías destruye los códigos QR al convertir bordes nítidos en puntos dispersos. Cámbialo siempre a \"None\" o \"Threshold\" (Umbral) cuando imprimas etiquetas logísticas.",
+      "title": "Ajuste clave en el driver: Dithering en \"None\""
     },
     {
       "type": "cta",
-      "text": "¿Necesitas elegir impresora 4×6, etiquetas, portarrollos o balanza para tu tienda hoy? Pregúntale gratis a nuestro Asesor IA."
+      "text": "¿Necesitas elegir entre una impresora de 203 DPI o 300 DPI para tus códigos QR y guías 100×150 mm? Consulta a nuestro Asesor IA o compara los modelos disponibles hoy en las tarjetas de Amazon integradas en la página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Crear Tamaño Personalizado 100×150 mm Revisando Legibilidad de Códigos QR y SKU sirve igual para Rollo, MUNBYN y KNAON?",
-      "a": "Sí. Aunque varíe la app Bluetooth o el driver USB de cada fabricante, las impresoras térmicas directas 4×6 comparten principios estándar de calibración, contraste, tamaño 101.6 × 152.4 mm y alimentación trasera sin DRM."
+      "q": "¿Por qué mis códigos QR salen con puntos grises o bordes dentados en 100×150 mm?",
+      "a": "El origen casi siempre está en tener activado el modo de tramado (dithering) fotográfico en el driver o imprimir una imagen de baja resolución escalada. Cambia la trama a \"None\" (blanco y negro puro) y exporta siempre desde PDF vectorial al 100 % de tamaño."
     },
     {
-      "q": "¿Cuántas etiquetas rinde un paquete de 500 o caja de 4,000 y cuánto cuesta cada 100 paquetes?",
-      "a": "Un paquete de 500 cubre 500 envíos (unos US$ 2.10–2.60 cada 100 paquetes) y una caja de 4,000 baja el costo a US$ 1.30–1.70 cada 100 paquetes, ahorrando hasta un 85 % frente a impresoras de tinta."
+      "q": "¿Es obligatorio comprar una impresora de 300 DPI para imprimir códigos QR?",
+      "a": "No necesariamente. Para códigos QR estándar de URL o rastreo de paquetería en tamaño mayor a 15×15 mm, una impresora de 203 DPI bien calibrada lee al instante. Los 300 DPI solo son decisivos en QR muy densos o etiquetas pequeñas de inventario."
     },
     {
-      "q": "¿Dónde consultar precios de equipos y accesorios relacionados en Amazon?",
-      "a": "En las tarjetas de producto integradas en esta página puedes consultar disponibilidad y precio actualizado en Amazon Estados Unidos (amazon.com) y Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "USPS Packaging & Label Placement Standards",
-      "url": "https://pe.usps.com/"
+      "q": "¿Cómo compruebo en segundos si mi código SKU pasará el escáner del courier?",
+      "a": "Un escaneo rápido con la app de cámara nativa o un lector de códigos de barras tras imprimir la primera etiqueta del lote basta para validar el contraste. Revisa que los espacios blancos entre barras se vean definidos a simple vista."
     }
   ],
   "related": [
-    "/configuracion-shopify-amazon-y-couriers/",
-    "/configuracion-shopify-amazon-y-couriers/rotacion-vertical-horizontal-cierre-ordenado-jornada-logistica-diaria/",
-    "/configuracion-shopify-amazon-y-couriers/margenes-sin-cortar-barras-velocidad-constante-cien-guias-hora/",
-    "/configuracion-shopify-amazon-y-couriers/margenes-sin-cortar-barras-diagnostico-rapido-luces-parpadeantes-sensor/"
+    "/configuracion-shopify-amazon-y-couriers/portal-usps-click-n-ship-conversion-hojas-completas-tamanos-despacho/",
+    "/configuracion-shopify-amazon-y-couriers/portal-usps-click-n-ship-identificacion-estantes-bodega-codigos-internos/",
+    "/configuracion-shopify-amazon-y-couriers/etiquetas-ups-fedex-dhl-operativa-multiplataforma-tienda-virtual-activa/",
+    "/configuracion-shopify-amazon-y-couriers/etiquetas-ups-fedex-dhl-respaldo-bultos-altos-apilados-orden/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/papel-personalizado-100x150mm-verificacion-visual-legibilidad-codigos-qr.webp"
 }

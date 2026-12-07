@@ -4,141 +4,122 @@
   "path": "/calibracion-mantenimiento-y-fallas/corregir-guias-cortadas-mitad-deteccion-automatica-boton-calibracion-inicial/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "corregir guias cortadas mitad deteccion automatica boton calibracion inicial",
   "title": "Corregir Etiquetas Cortadas a la Mitad Ejecutando Calibración Rápida con Botón Feed",
-  "seoTitle": "Corregir Etiquetas Cortadas a la Mitad Ejecutando Calibración Rápida con Botón Feed | DespachoListo.com",
-  "metaDescription": "Guía operativa sobre Corregir Etiquetas Cortadas a la Mitad Ejecutando Calibración Rápida con Botón Feed. Pasos prácticos para Rollo, MUNBYN, KNAON, etiquetas 4×6, balanzas y despacho e-commerce.",
-  "excerpt": "Tutorial práctico sobre Corregir Etiquetas Cortadas a la Mitad Ejecutando Calibración Rápida con Botón Feed: guía técnica y operativa sobre corregir etiquetas cortadas a la mitad ejecutando calibración rápida con botón feed, explicando compatibilidad real y configuración.",
-  "quickAnswer": "Para aplicar correctamente Corregir Etiquetas Cortadas a la Mitad Ejecutando Calibración Rápida con Botón Feed, verifica tu formato de salida exacto (4×6 pulgadas / 100×150 mm), elige el método de conexión adecuado (USB, Bluetooth o Wi-Fi AirPrint) y utiliza etiquetas fan-fold o en rollo sin DRM. Esta guía técnica y operativa sobre corregir etiquetas cortadas a la mitad ejecutando calibración rápida con botón feed, explicando compatibilidad real y configuración optimiza Rollo, MUNBYN y KNAON bajando el costo por cada 100 envíos a ~US$ 1.80.",
-  "readingMinutes": 6,
+  "seoTitle": "Corregir Etiquetas Cortadas a la Mitad Ejecutando Calibración Rápida con Botón Feed | despacholisto.com",
+  "metaDescription": "Aprende a corregir etiquetas cortadas a la mitad ejecutando la calibración automática con el botón Feed en impresoras Rollo, MUNBYN y KNAON.",
+  "excerpt": "Corrige etiquetas cortadas a la mitad en segundos ejecutando la calibración automática del sensor de huecos (Gap) mediante el botón Feed.",
+  "quickAnswer": "Las guías cortadas a la mitad suelen ocurrir porque el sensor óptico perdió la referencia del espacio entre etiquetas (gap). Con la impresora encendida y la tapa cerrada, mantén presionado el botón Feed de 3 a 4 segundos hasta que avance dos etiquetas y se detenga en la línea de corte.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial e-commerce fulfillment photography, Side-profile studio shot highlighting rear label slot, feed alignment and sleek compact chassis: open 4x6 thermal printer cover showing clean platen roller and thermal printhead maintenance setup, on a dark slate desk mat next to a smartphone, laptop and neatly sealed parcels, warm golden-hour afternoon sunlight streaming into a modern studio. Clean geometric barcode stripes only, no readable letters, no brand logos, no watermarks.",
+    "prompt": "Close inspection angle highlighting materials, latches and finish: realistic scene illustrating 'Corregir Etiquetas Cortadas a la Mitad Ejecutando Calibración Rápida con Botón Feed' (corregir guias cortadas mitad deteccion automatica boton calibracion inicial) for despacholisto.com, featuring equipment in terracotta copper accent with matte slate body, inside a bright contemporary apartment with minimalist decor, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Corregir Etiquetas Cortadas a la Mitad Ejecutando Calibración Rápida con Botón Feed"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Corregir Etiquetas Cortadas a la Mitad Ejecutando Calibración Rápida con Botón Feed** evita retrasos en paquetería, códigos ilegibles, atascos de etiquetas y gastos innecesarios por envío. En **DespachoListo.com** elaboramos esta **guía técnica y operativa sobre corregir etiquetas cortadas a la mitad ejecutando calibración rápida con botón feed, explicando compatibilidad real y configuración** aplicada a impresoras térmicas **Rollo, MUNBYN y KNAON**, etiquetas **4×6**, portarrollos y balanzas digitales disponibles en **Amazon Estados Unidos**."
+      "text": "Acabas de instalar un rollo nuevo de etiquetas 4×6, envías la primera orden de prueba y la impresora parte la guía en dos mitades o se detiene en medio del texto del destinatario. Antes de tocar un solo ajuste en tu computadora, el problema está en que la memoria interna aún conserva las medidas del lote anterior."
     },
     {
       "type": "h2",
-      "text": "Claves operativas: Corregir Etiquetas Cortadas a la Mitad Ejecutando Calibración Rápida con Botón Feed"
+      "text": "Cómo funciona el sensor de huecos (Gap) al pulsar el botón Feed"
     },
     {
       "type": "p",
-      "text": "En un flujo de e-commerce real, aplicar correctamente esta **guía técnica y operativa sobre corregir etiquetas cortadas a la mitad ejecutando calibración rápida con botón feed, explicando compatibilidad real y configuración** impacta tanto en tu velocidad de empaque (minutos ahorrados por cada 100 envíos) como en la tasa de lectura a la primera por los lectores láser de USPS, UPS, FedEx, DHL y Mercado Envíos."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla de estación de despacho antes de imprimir en lote",
-      "text": "Configura siempre el tamaño de página exacto en 4 × 6 pulgadas (101.6 × 152.4 mm), verifica que el papel térmico tenga el recubrimiento mirando hacia el cabezal y realiza una prueba de 1 etiqueta antes de mandar 50 guías seguidas."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica en Rollo, MUNBYN y KNAON (y costo × 100 paquetes)"
+      "text": "Las impresoras térmicas directas como la **Rollo X1038**, **MUNBYN RealWriter 941 (ITPP941)**, **RW402B** y **KNAON** utilizan un sensor óptico infrarrojo para detectar el espacio translúcido (*gap*) entre una etiqueta y otra. Cuando cambias de marca de papel, pasas de rollo a **fan-fold** o abres la tapa en medio de un trabajo, la longitud exacta registrada en memoria se desincroniza. Si el sensor no lee el inicio real del adhesivo, la impresora calcula mal el avance y corta la guía por la mitad. La calibración inicial con el **botón Feed** mide el grosor del papel respaldo y fija el punto cero exacto."
     },
     {
       "type": "table",
-      "caption": "Matriz técnica aplicada a Corregir Etiquetas Cortadas a la Mitad Ejecutando Calibración Rápida con Botón Feed",
       "headers": [
-        "Marca y Modelo",
-        "Volumen y Conexión Celular / PC",
-        "Etiquetas Aceptadas (Rollo / Fan-Fold)",
-        "Costo / 100 Paquetes"
+        "Modelo / Familia",
+        "Acción en Botón Feed",
+        "Señal de Calibración Completa"
       ],
       "rows": [
         [
-          "**Rollo ([X1040 Wireless](/resenas-impresoras-termicas-4x6/rollo-wireless-x1040-impresora-termica-wifi-airprint-resena/) / X1038 USB)**",
-          "30 a +400/día · Wi-Fi AirPrint nativo o USB estable",
-          "Ranura trasera abierta: Fan-Fold o rollos con portarrollos externo",
-          "US$ 1.50 – US$ 2.40"
+          "Rollo X1038 / X1040",
+          "Mantener pulsado 3 segundos con luz encendida",
+          "Avanza 1–2 etiquetas y emite 1 pitido corto"
         ],
         [
-          "**MUNBYN ([941 USB](/resenas-impresoras-termicas-4x6/munbyn-realwriter-941-itpp941-impresora-termica-usb-resena/) / [RW130B BT](/resenas-impresoras-termicas-4x6/munbyn-rw130b-bluetooth-impresora-termica-resena/) / 941P)**",
-          "10 a 150/día · Bluetooth App móvil + USB (203 / 300 DPI)",
-          "Fan-Fold y rollo externo (bandeja interna en ITPP129)",
-          "US$ 1.60 – US$ 2.50"
+          "MUNBYN ITPP941 / 941P / RW402B",
+          "Mantener pulsado hasta oír 1 o 2 pitidos (3–4 s)",
+          "Realiza barrido de 2 etiquetas y para en el corte"
         ],
         [
-          "**KNAON ([Y812BT Bluetooth](/resenas-impresoras-termicas-4x6/knaon-y812bt-bluetooth-impresora-termica-economica-resena/))**",
-          "1 a 45/día · Bluetooth (App) + USB/USB-C económico",
-          "Fan-Fold trasero y rollo externo con soporte universal",
-          "US$ 1.60 – US$ 2.50"
-        ],
-        [
-          "**Comparativa vs Hoja Carta Inkjet/Láser**",
-          "Requiere recortar, alinear y sellar con cinta encima",
-          "Hojas 8.5×11\" + cartuchos de tinta o tóner",
-          "US$ 10.00 – US$ 18.00"
+          "KNAON Bluetooth / USB",
+          "Pulsar 3 segundos hasta parpadeo de estado",
+          "Detiene exactamente en la línea perforada"
         ]
-      ]
+      ],
+      "caption": "Secuencia de calibración con botón Feed según familia de impresora"
     },
     {
       "type": "h2",
-      "text": "Procedimiento paso a paso: Corregir Etiquetas Cortadas a la Mitad Ejecutando Calibración Rápida con Botón Feed"
+      "text": "Pasos exactos para ejecutar la detección automática sin desperdiciar rollo"
+    },
+    {
+      "type": "p",
+      "text": "Para calibrar correctamente, enciende la impresora y asegúrate de que la primera etiqueta sobresalga unos milímetros por la ranura frontal con la tapa bien cerrada. Si usas alimentación por **ranura posterior**, comprueba que la pila fan-fold esté alineada sin rozar paredes; puedes comparar detalles en nuestra guía de [bandeja interna frente a ranura trasera](/calibracion-mantenimiento-y-fallas/deteccion-hueco-boton-feed-bandeja-interna-frente-ranura-posterior/). Además, tras calibrar, valida siempre la nitidez revisando la [legibilidad de códigos QR y SKU](/calibracion-mantenimiento-y-fallas/reparar-estado-sin-conexion-usb-verificacion-visual-legibilidad-codigos-qr/)."
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Revisa tu modelo de impresora, conexión y formato de etiqueta",
-          "text": "Confirma si tu equipo conecta por USB, Bluetooth (mediante app puente) o Wi-Fi AirPrint nativo, y si alimentas desde pila plegada fan-fold o desde un portarrollos externo."
+          "name": "Enciende y cierra la tapa",
+          "text": "Verifica que ambas trabas laterales de la tapa superior hagan clic firme para que el rodillo ejerza presión uniforme."
         },
         {
-          "name": "Aplica el ajuste técnico recomendado sin forzar el hardware",
-          "text": "Implementa paso a paso esta guía técnica y operativa sobre corregir etiquetas cortadas a la mitad ejecutando calibración rápida con botón feed, explicando compatibilidad real y configuración, verificando escala al 100 % (sin 'Ajustar a página' si el PDF ya es 4×6\") y contraste de código de barras."
+          "name": "Mantén pulsado Feed",
+          "text": "Presiona el botón superior sin soltarlo durante unos 3 a 4 segundos hasta escuchar el pitido de confirmación o ver el parpadeo del LED."
         },
         {
-          "name": "Valida pesaje, pegado y escaneo antes de entregar al courier",
-          "text": "Pesa el paquete sellado con Tara/Hold, pega la etiqueta térmica en zona plana (sin doblar las barras por la esquina ni cubrirlas con cinta transparente) y escanea un código de prueba con la cámara del celular."
+          "name": "Comprueba el punto de corte",
+          "text": "Suelta el botón; la impresora avanzará dos etiquetas y la línea de perforación debe quedar alineada justo sobre la sierra frontal."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes al etiquetar y despachar que debes evitar"
+      "text": "Qué revisar si la calibración automática falla repetidamente"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Cubrir la etiqueta térmica con cinta adhesiva:** la reacción del pegamento con el papel térmico borra el código de barras en pocos días; utiliza etiquetas impermeables y pégalas directamente limpiando el cabezal según nuestra **[guía de limpieza IPA](/calibracion-mantenimiento-y-fallas/como-limpiar-el-cabezal-de-impresora-termica-lineas-blancas/)**.",
-        "**Imprimir guías de Shopify o Mercado Libre en formato carta sin recortar:** activa siempre la salida `4×6` nativa revisando la **[guía de configuración en plataformas](/configuracion-shopify-amazon-y-couriers/configurar-etiquetas-4x6-en-shopify-amazon-y-mercado-envios/)**.",
-        "**Dejar el rollo suelto rodando sobre la mesa:** evita jalones y etiquetas torcidas utilizando pilas fan-fold o un **[portarrollos dual 2-en-1](/etiquetas-termicas-y-portarrollos/mejores-portarrollos-externos-para-rollo-munbyn-y-knaon/)**."
-      ]
+      "type": "p",
+      "text": "Si después de ejecutar la secuencia dos veces la impresora sigue cortando las guías a la mitad, revisa el pequeño ojo del sensor óptico dentro del chasis: un trozo de etiqueta despegada o polvo de adhesivo bloqueando la lente impide leer los huecos. Limpia la zona suavemente con un hisopo y revisa nuestra guía para [prevenir residuos de adhesivo y desviación del rodillo](/calibracion-mantenimiento-y-fallas/deteccion-hueco-boton-feed-limpieza-residuos-pegamento-desvio-rodillo/), o vuelve al [hub de calibración y fallas comunes](/calibracion-mantenimiento-y-fallas/)."
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "Si utilizas etiquetas continuas sin separación (como recibos) o etiquetas con marca negra trasera, cambia el modo de sensor en el driver de 'Gap' a 'Continuous' o 'Black Mark' antes de calibrar.",
+      "title": "Nota sobre tipos de sensor"
     },
     {
       "type": "cta",
-      "text": "¿Necesitas elegir impresora 4×6, etiquetas, portarrollos o balanza para tu tienda hoy? Pregúntale gratis a nuestro Asesor IA."
+      "text": "¿Necesitas una impresora térmica con detección automática rápida para evitar cortes erráticos? Consulta al Asesor IA de despacholisto.com o verifica los modelos Rollo, MUNBYN y KNAON en las tarjetas de Amazon de esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Corregir Etiquetas Cortadas a la Mitad Ejecutando Calibración Rápida con Botón Feed sirve igual para Rollo, MUNBYN y KNAON?",
-      "a": "Sí. Aunque varíe la app Bluetooth o el driver USB de cada fabricante, las impresoras térmicas directas 4×6 comparten principios estándar de calibración, contraste, tamaño 101.6 × 152.4 mm y alimentación trasera sin DRM."
+      "q": "¿Cada cuánto tiempo debo calibrar la impresora con el botón Feed?",
+      "a": "No es necesario hacerlo en cada impresión. Solo debes ejecutar la calibración con el botón Feed cuando cambias a una marca diferente de etiquetas, pasas de rollo a fan-fold o notas un corte desfasado tras abrir la tapa."
     },
     {
-      "q": "¿Cuántas etiquetas rinde un paquete de 500 o caja de 4,000 y cuánto cuesta cada 100 paquetes?",
-      "a": "Un paquete de 500 cubre 500 envíos (unos US$ 2.10–2.60 cada 100 paquetes) y una caja de 4,000 baja el costo a US$ 1.30–1.70 cada 100 paquetes, ahorrando hasta un 85 % frente a impresoras de tinta."
+      "q": "¿Por qué la impresora expulsa dos o tres etiquetas durante la calibración?",
+      "a": "Es normal que avance entre dos y tres etiquetas para medir la longitud exacta y la transparencia del espacio entre ellas. Después de ese ciclo inicial, quedará lista en el punto exacto de corte."
     },
     {
-      "q": "¿Dónde consultar precios de equipos y accesorios relacionados en Amazon?",
-      "a": "En las tarjetas de producto integradas en esta página puedes consultar disponibilidad y precio actualizado en Amazon Estados Unidos (amazon.com) y Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "USPS Packaging & Label Placement Standards",
-      "url": "https://pe.usps.com/"
+      "q": "¿Qué hago si tras pulsar Feed la luz parpadea en rojo y sigue cortando mal?",
+      "a": "Limpia el sensor óptico interno con aire comprimido o un hisopo seco, verifica que las guías laterales sujeten bien el papel y confirma en el driver que el tipo de medio esté en 'Etiquetas con huecos (Gap)'."
     }
   ],
   "related": [
-    "/calibracion-mantenimiento-y-fallas/",
-    "/calibracion-mantenimiento-y-fallas/reset-fabrica-sensores-opticos-control-inventarios-chicos-etiquetas-estrechas/",
-    "/calibracion-mantenimiento-y-fallas/reset-fabrica-sensores-opticos-ventajas-impresion-portatil-ferias-locales/",
-    "/calibracion-mantenimiento-y-fallas/reset-fabrica-sensores-opticos-proteccion-electrica-regletas-voltaje-estable/"
+    "/calibracion-mantenimiento-y-fallas/reparar-estado-sin-conexion-usb-verificacion-visual-legibilidad-codigos-qr/",
+    "/calibracion-mantenimiento-y-fallas/deteccion-hueco-boton-feed-bandeja-interna-frente-ranura-posterior/",
+    "/calibracion-mantenimiento-y-fallas/deteccion-hueco-boton-feed-limpieza-residuos-pegamento-desvio-rodillo/",
+    "/calibracion-mantenimiento-y-fallas/deteccion-hueco-boton-feed-volumen-cajas-cuatro-mil-mayorista/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/corregir-guias-cortadas-mitad-deteccion-automatica-boton-calibracion-inicial.webp"
 }

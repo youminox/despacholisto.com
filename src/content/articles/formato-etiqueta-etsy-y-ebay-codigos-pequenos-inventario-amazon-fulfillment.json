@@ -3,142 +3,129 @@
   "pillar": "configuracion-shopify-amazon-y-couriers",
   "path": "/configuracion-shopify-amazon-y-couriers/formato-etiqueta-etsy-y-ebay-codigos-pequenos-inventario-amazon-fulfillment/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "formato etiqueta etsy y ebay codigos pequenos inventario amazon fulfillment",
   "title": "Configurar Salida 4×6 en Etsy y eBay en Códigos Pequeños FNSKU para Amazon FBA",
-  "seoTitle": "Configurar Salida 4×6 en Etsy y eBay en Códigos Pequeños FNSKU para Amazon FBA | DespachoListo.com",
-  "metaDescription": "Guía operativa sobre Configurar Salida 4×6 en Etsy y eBay en Códigos Pequeños FNSKU para Amazon FBA. Pasos prácticos para Rollo, MUNBYN, KNAON, etiquetas 4×6, balanzas y despacho e-commerce.",
-  "excerpt": "Tutorial práctico sobre Configurar Salida 4×6 en Etsy y eBay en Códigos Pequeños FNSKU para Amazon FBA: guía técnica y operativa sobre configurar salida 4×6 en etsy y ebay en códigos pequeños fnsku para amazon fba, explicando compatibilidad real y configuración.",
-  "quickAnswer": "Para aplicar correctamente Configurar Salida 4×6 en Etsy y eBay en Códigos Pequeños FNSKU para Amazon FBA, verifica tu formato de salida exacto (4×6 pulgadas / 100×150 mm), elige el método de conexión adecuado (USB, Bluetooth o Wi-Fi AirPrint) y utiliza etiquetas fan-fold o en rollo sin DRM. Esta guía técnica y operativa sobre configurar salida 4×6 en etsy y ebay en códigos pequeños fnsku para amazon fba, explicando compatibilidad real y configuración optimiza Rollo, MUNBYN y KNAON bajando el costo por cada 100 envíos a ~US$ 1.80.",
+  "seoTitle": "Configurar Salida 4×6 en Etsy y eBay en Códigos Pequeños FNSKU para Amazon FBA | despacholisto.com",
+  "metaDescription": "Configura guías 4×6 en Etsy y eBay y alterna con códigos FNSKU para Amazon FBA sin cortes ni errores de lectura usando impresoras térmicas de 203 y 300 DPI.",
+  "excerpt": "Aprende a alternar guías térmicas 4×6 de Etsy y eBay con etiquetas pequeñas FNSKU para Amazon FBA usando perfiles separados, calibración rápida y resolución de 300 DPI sin desperdiciar rollos.",
+  "quickAnswer": "Para combinar guías **4×6** de **Etsy** y **eBay** con códigos **FNSKU** de **Amazon FBA**, activa el formato térmico **4×6** en ambas plataformas, crea dos perfiles de tamaño distintos en el driver y recalibra el sensor al cambiar el ancho del rollo. Para códigos FNSKU muy densos, una impresora de **300 DPI** como la **MUNBYN 941P** evita barras borrosas.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial e-commerce fulfillment photography, Side-profile studio shot highlighting rear label slot, feed alignment and sleek compact chassis: ecommerce laptop workspace connected to a 4x6 thermal shipping printer generating courier labels, on a clean white fulfillment counter alongside an external dual roll label holder, warm golden-hour afternoon sunlight streaming into a modern studio. Clean geometric barcode stripes only, no readable letters, no brand logos, no watermarks.",
+    "prompt": "Close inspection angle highlighting materials, latches and finish: realistic scene illustrating 'Configurar Salida 4×6 en Etsy y eBay en Códigos Pequeños FNSKU para Amazon FBA' (formato etiqueta etsy y ebay codigos pequenos inventario amazon fulfillment) for despacholisto.com, featuring equipment in graphite gray with subtle amber indicator details, in a clean modern garage or studio corner with slate flooring, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Configurar Salida 4×6 en Etsy y eBay en Códigos Pequeños FNSKU para Amazon FBA"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Configurar Salida 4×6 en Etsy y eBay en Códigos Pequeños FNSKU para Amazon FBA** evita retrasos en paquetería, códigos ilegibles, atascos de etiquetas y gastos innecesarios por envío. En **DespachoListo.com** elaboramos esta **guía técnica y operativa sobre configurar salida 4×6 en etsy y ebay en códigos pequeños fnsku para amazon fba, explicando compatibilidad real y configuración** aplicada a impresoras térmicas **Rollo, MUNBYN y KNAON**, etiquetas **4×6**, portarrollos y balanzas digitales disponibles en **Amazon Estados Unidos**."
+      "text": "Alternar entre guías de envío **4×6 pulgadas** descargadas desde **Etsy** o **eBay** y etiquetas diminutas **FNSKU** de **Amazon FBA** suele provocar recortes laterales, códigos borrosos o desperdicio de papel cuando el driver conserva el perfil anterior. Un mismo equipo de escritorio puede resolver ambos flujos sin reconfigurar todo desde cero si ajustas la resolución y los perfiles de papel correctamente."
     },
     {
       "type": "h2",
-      "text": "Claves operativas: Configurar Salida 4×6 en Etsy y eBay en Códigos Pequeños FNSKU para Amazon FBA"
+      "text": "Ajuste de perfil 4×6 en Etsy y eBay frente a plantillas FNSKU"
     },
     {
       "type": "p",
-      "text": "En un flujo de e-commerce real, aplicar correctamente esta **guía técnica y operativa sobre configurar salida 4×6 en etsy y ebay en códigos pequeños fnsku para amazon fba, explicando compatibilidad real y configuración** impacta tanto en tu velocidad de empaque (minutos ahorrados por cada 100 envíos) como en la tasa de lectura a la primera por los lectores láser de USPS, UPS, FedEx, DHL y Mercado Envíos."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla de estación de despacho antes de imprimir en lote",
-      "text": "Configura siempre el tamaño de página exacto en 4 × 6 pulgadas (101.6 × 152.4 mm), verifica que el papel térmico tenga el recubrimiento mirando hacia el cabezal y realiza una prueba de 1 etiqueta antes de mandar 50 guías seguidas."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica en Rollo, MUNBYN y KNAON (y costo × 100 paquetes)"
+      "text": "Tanto **Etsy** como **eBay** ofrecen en sus paneles de despacho una opción nativa para generar PDF en formato térmico **4×6** (**101.6 × 152.4 mm**), evitando la hoja carta de **8.5 × 11 pulgadas** que obliga a recortar manualmente. Sin embargo, al preparar cajas rumbo a bodegas de **Amazon Fulfillment**, los códigos **FNSKU** suelen imprimirse en formatos estrechos como **1 × 2.625 pulgadas** o **2.25 × 1.25 pulgadas**. Si envías un archivo FNSKU con el perfil **4×6** activo, la impresora expulsará etiquetas en blanco o desplazará las barras fuera del adhesivo; por ello conviene crear dos colas de impresión independientes en Windows o macOS y revisar las [pautas para configurar Shopify, Amazon y couriers](/configuracion-shopify-amazon-y-couriers/)."
     },
     {
       "type": "table",
-      "caption": "Matriz técnica aplicada a Configurar Salida 4×6 en Etsy y eBay en Códigos Pequeños FNSKU para Amazon FBA",
       "headers": [
-        "Marca y Modelo",
-        "Volumen y Conexión Celular / PC",
-        "Etiquetas Aceptadas (Rollo / Fan-Fold)",
-        "Costo / 100 Paquetes"
+        "Modelo de impresora",
+        "Resolución nativa",
+        "Uso óptimo en flujo mixto",
+        "Conectividad principal"
       ],
       "rows": [
         [
-          "**Rollo ([X1040 Wireless](/resenas-impresoras-termicas-4x6/rollo-wireless-x1040-impresora-termica-wifi-airprint-resena/) / X1038 USB)**",
-          "30 a +400/día · Wi-Fi AirPrint nativo o USB estable",
-          "Ranura trasera abierta: Fan-Fold o rollos con portarrollos externo",
-          "US$ 1.50 – US$ 2.40"
+          "**MUNBYN RealWriter 941P**",
+          "**300 DPI**",
+          "FNSKU pequeños, QR densos y guías 4×6",
+          "USB directo"
         ],
         [
-          "**MUNBYN ([941 USB](/resenas-impresoras-termicas-4x6/munbyn-realwriter-941-itpp941-impresora-termica-usb-resena/) / [RW130B BT](/resenas-impresoras-termicas-4x6/munbyn-rw130b-bluetooth-impresora-termica-resena/) / 941P)**",
-          "10 a 150/día · Bluetooth App móvil + USB (203 / 300 DPI)",
-          "Fan-Fold y rollo externo (bandeja interna en ITPP129)",
-          "US$ 1.60 – US$ 2.50"
+          "**Rollo Wireless X1040**",
+          "**203 DPI**",
+          "Guías 4×6 de Etsy/eBay a **150 mm/s**",
+          "Wi-Fi AirPrint + USB"
         ],
         [
-          "**KNAON ([Y812BT Bluetooth](/resenas-impresoras-termicas-4x6/knaon-y812bt-bluetooth-impresora-termica-economica-resena/))**",
-          "1 a 45/día · Bluetooth (App) + USB/USB-C económico",
-          "Fan-Fold trasero y rollo externo con soporte universal",
-          "US$ 1.60 – US$ 2.50"
+          "**Rollo USB X1038**",
+          "**203 DPI**",
+          "Estación fija PC/Mac con detección automática",
+          "USB comercial"
         ],
         [
-          "**Comparativa vs Hoja Carta Inkjet/Láser**",
-          "Requiere recortar, alinear y sellar con cinta encima",
-          "Hojas 8.5×11\" + cartuchos de tinta o tóner",
-          "US$ 10.00 – US$ 18.00"
+          "**MUNBYN RealWriter 130B**",
+          "**203 DPI**",
+          "Rollos internos y fan-fold desde móvil o PC",
+          "Bluetooth + USB"
         ]
-      ]
+      ],
+      "caption": "Comparativa técnica para alternar guías 4×6 y códigos FNSKU sin errores de lectura"
     },
     {
       "type": "h2",
-      "text": "Procedimiento paso a paso: Configurar Salida 4×6 en Etsy y eBay en Códigos Pequeños FNSKU para Amazon FBA"
+      "text": "Por qué los 300 DPI marcan la diferencia en códigos FNSKU estrechos"
+    },
+    {
+      "type": "p",
+      "text": "Aunque **203 DPI** resulta suficiente para guías de **USPS**, **UPS** o **FedEx** en **4×6**, los códigos **FNSKU** condensan barras muy finas en apenas **25 mm** de alto. En esas dimensiones, un cabezal de **300 DPI** como el de la **MUNBYN RealWriter 941P (ITPP941P)** evita que las barras adyacentes se fusionen y garantiza lectura inmediata en los escáneres de recepción de Amazon. Si también gestionas SKU internos reducidos, revisa cómo [controlar inventarios chicos con etiquetas estrechas sin giros erróneos](/configuracion-shopify-amazon-y-couriers/rotacion-vertical-horizontal-control-inventarios-chicos-etiquetas-estrechas/)."
+    },
+    {
+      "type": "h2",
+      "text": "Verificación física antes de sellar el envío a bodega"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Revisa tu modelo de impresora, conexión y formato de etiqueta",
-          "text": "Confirma si tu equipo conecta por USB, Bluetooth (mediante app puente) o Wi-Fi AirPrint nativo, y si alimentas desde pila plegada fan-fold o desde un portarrollos externo."
+          "name": "Calibra el sensor al cambiar de rollo",
+          "text": "Mantén presionado el botón de alimentación hasta escuchar un pitido cuando pases de **4×6** a rollo **FNSKU** para que el sensor reconozca el nuevo salto entre etiquetas."
         },
         {
-          "name": "Aplica el ajuste técnico recomendado sin forzar el hardware",
-          "text": "Implementa paso a paso esta guía técnica y operativa sobre configurar salida 4×6 en etsy y ebay en códigos pequeños fnsku para amazon fba, explicando compatibilidad real y configuración, verificando escala al 100 % (sin 'Ajustar a página' si el PDF ya es 4×6\") y contraste de código de barras."
+          "name": "Desactiva el escalado automático del visor PDF",
+          "text": "En Adobe Acrobat o el navegador, selecciona **Tamaño real (100 %)** en lugar de Ajustar a la página para no adelgazar las barras del FNSKU."
         },
         {
-          "name": "Valida pesaje, pegado y escaneo antes de entregar al courier",
-          "text": "Pesa el paquete sellado con Tara/Hold, pega la etiqueta térmica en zona plana (sin doblar las barras por la esquina ni cubrirlas con cinta transparente) y escanea un código de prueba con la cámara del celular."
+          "name": "Comprueba las luces de estado del chasis",
+          "text": "Si el LED parpadea en rojo tras cambiar de ancho, consulta la guía para [interpretar avisos luminosos del sensor al instante](/configuracion-shopify-amazon-y-couriers/margenes-sin-cortar-barras-diagnostico-rapido-luces-parpadeantes-sensor/)."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes al etiquetar y despachar que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Cubrir la etiqueta térmica con cinta adhesiva:** la reacción del pegamento con el papel térmico borra el código de barras en pocos días; utiliza etiquetas impermeables y pégalas directamente limpiando el cabezal según nuestra **[guía de limpieza IPA](/calibracion-mantenimiento-y-fallas/como-limpiar-el-cabezal-de-impresora-termica-lineas-blancas/)**.",
-        "**Imprimir guías de Shopify o Mercado Libre en formato carta sin recortar:** activa siempre la salida `4×6` nativa revisando la **[guía de configuración en plataformas](/configuracion-shopify-amazon-y-couriers/configurar-etiquetas-4x6-en-shopify-amazon-y-mercado-envios/)**.",
-        "**Dejar el rollo suelto rodando sobre la mesa:** evita jalones y etiquetas torcidas utilizando pilas fan-fold o un **[portarrollos dual 2-en-1](/etiquetas-termicas-y-portarrollos/mejores-portarrollos-externos-para-rollo-munbyn-y-knaon/)**."
-      ]
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Nunca imprimas un lote completo de **50 o 100 FNSKU** sin escanear primero una etiqueta de prueba con la app de tu celular o un lector láser; un margen desplazado **2 mm** puede provocar rechazos en recepción de Amazon FBA.",
+      "title": "Regla de oro antes de etiquetar inventario FBA"
     },
     {
       "type": "cta",
-      "text": "¿Necesitas elegir impresora 4×6, etiquetas, portarrollos o balanza para tu tienda hoy? Pregúntale gratis a nuestro Asesor IA."
+      "text": "Compara la disponibilidad actual de impresoras **300 DPI** y rollos estrechos en las tarjetas de Amazon integradas en esta página, o consulta al **Asesor IA** del portal si necesitas elegir entre **MUNBYN 941P** y **Rollo X1040** para tu volumen diario."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Configurar Salida 4×6 en Etsy y eBay en Códigos Pequeños FNSKU para Amazon FBA sirve igual para Rollo, MUNBYN y KNAON?",
-      "a": "Sí. Aunque varíe la app Bluetooth o el driver USB de cada fabricante, las impresoras térmicas directas 4×6 comparten principios estándar de calibración, contraste, tamaño 101.6 × 152.4 mm y alimentación trasera sin DRM."
+      "q": "¿Puedo usar la misma impresora 4×6 para guías de eBay y etiquetas FNSKU?",
+      "a": "Sí, impresoras como la **Rollo X1038** o la **MUNBYN 941P** admiten anchos desde **1.57 hasta 4.3 pulgadas** ajustando las guías laterales del alimentador. Solo recuerda ejecutar la calibración automática de sensor cada vez que cambies de formato para evitar saltos de papel."
     },
     {
-      "q": "¿Cuántas etiquetas rinde un paquete de 500 o caja de 4,000 y cuánto cuesta cada 100 paquetes?",
-      "a": "Un paquete de 500 cubre 500 envíos (unos US$ 2.10–2.60 cada 100 paquetes) y una caja de 4,000 baja el costo a US$ 1.30–1.70 cada 100 paquetes, ahorrando hasta un 85 % frente a impresoras de tinta."
+      "q": "¿Por qué conviene 300 DPI en lugar de 203 DPI para códigos FNSKU?",
+      "a": "Las etiquetas **FNSKU** tienen barras muy delgadas; en **203 DPI** pueden verse ligeramente dentadas si el archivo PDF se escala mal, mientras que en **300 DPI** conservan bordes definidos y pasan los controles automáticos de los centros logísticos de Amazon sin reimpresiones."
     },
     {
-      "q": "¿Dónde consultar precios de equipos y accesorios relacionados en Amazon?",
-      "a": "En las tarjetas de producto integradas en esta página puedes consultar disponibilidad y precio actualizado en Amazon Estados Unidos (amazon.com) y Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "USPS Packaging & Label Placement Standards",
-      "url": "https://pe.usps.com/"
+      "q": "¿Dónde se activa el formato 4×6 dentro de Etsy y eBay?",
+      "a": "En Seller Hub de **eBay** y en el Administrador de envíos de **Etsy**, entra en Preferencias de impresión y selecciona el tamaño **4 × 6 pulgadas (térmica)** antes de comprar la guía. Así evitarás recortar archivos tamaño carta manualmente."
     }
   ],
   "related": [
-    "/configuracion-shopify-amazon-y-couriers/",
-    "/configuracion-shopify-amazon-y-couriers/salida-nativa-shopify-shipping-operando-directo-telefono-inteligente-mano/",
-    "/configuracion-shopify-amazon-y-couriers/salida-nativa-shopify-shipping-computadoras-apple-macbook-silicon-actuales/",
-    "/configuracion-shopify-amazon-y-couriers/salida-nativa-shopify-shipping-navegador-google-chrome-drivers-windows/"
+    "/configuracion-shopify-amazon-y-couriers/rotacion-vertical-horizontal-control-inventarios-chicos-etiquetas-estrechas/",
+    "/configuracion-shopify-amazon-y-couriers/rotacion-vertical-horizontal-eliminacion-fallos-comunicacion-bluetooth-cerca/",
+    "/configuracion-shopify-amazon-y-couriers/rotacion-vertical-horizontal-comparativa-calidad-adhesivo-invierno-verano/",
+    "/configuracion-shopify-amazon-y-couriers/margenes-sin-cortar-barras-diagnostico-rapido-luces-parpadeantes-sensor/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/formato-etiqueta-etsy-y-ebay-codigos-pequenos-inventario-amazon-fulfillment.webp"
 }

@@ -4,141 +4,120 @@
   "path": "/configuracion-shopify-amazon-y-couriers/rotacion-vertical-horizontal-control-inventarios-chicos-etiquetas-estrechas/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "rotacion vertical horizontal control inventarios chicos etiquetas estrechas",
   "title": "Corregir Orientación Girada al Imprimir Controlando Stock Interno con Códigos Chicos",
-  "seoTitle": "Corregir Orientación Girada al Imprimir Controlando Stock Interno con Códigos Chicos | DespachoListo.com",
-  "metaDescription": "Guía operativa sobre Corregir Orientación Girada al Imprimir Controlando Stock Interno con Códigos Chicos. Pasos prácticos para Rollo, MUNBYN, KNAON, etiquetas 4×6, balanzas y despacho e-commerce.",
-  "excerpt": "Tutorial práctico sobre Corregir Orientación Girada al Imprimir Controlando Stock Interno con Códigos Chicos: guía técnica y operativa sobre corregir orientación girada al imprimir controlando stock interno con códigos chicos, explicando compatibilidad real y configuración.",
-  "quickAnswer": "Para aplicar correctamente Corregir Orientación Girada al Imprimir Controlando Stock Interno con Códigos Chicos, verifica tu formato de salida exacto (4×6 pulgadas / 100×150 mm), elige el método de conexión adecuado (USB, Bluetooth o Wi-Fi AirPrint) y utiliza etiquetas fan-fold o en rollo sin DRM. Esta guía técnica y operativa sobre corregir orientación girada al imprimir controlando stock interno con códigos chicos, explicando compatibilidad real y configuración optimiza Rollo, MUNBYN y KNAON bajando el costo por cada 100 envíos a ~US$ 1.80.",
-  "readingMinutes": 6,
+  "seoTitle": "Corregir Orientación Girada al Imprimir Controlando Stock Interno con Códigos Chicos | despacholisto.com",
+  "metaDescription": "Corrige la orientación girada al imprimir etiquetas estrechas de inventario en impresoras 4×6 y gestiona códigos SKU/FNSKU chicos con perfiles dedicados.",
+  "excerpt": "Aprende a corregir la orientación girada al cambiar entre guías 4×6 y etiquetas estrechas de inventario (2×1 o FNSKU) creando perfiles dedicados y calibrando las guías laterales.",
+  "quickAnswer": "Para imprimir etiquetas estrechas de stock (**2×1\"** o **FNSKU**) sin errores de orientación, crea un perfil personalizado con el ancho y alto exactos en el controlador, ajusta las guías laterales al milímetro y ejecuta la detección automática de brechas cada vez que cambies de rollo. Para códigos diminutos, prioriza **300 DPI**.",
+  "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial e-commerce fulfillment photography, Oblique shipping counter photography with soft background bokeh and crisp label textures: ecommerce laptop workspace connected to a 4x6 thermal shipping printer generating courier labels, next to a stack of folded 4x6 fan-fold labels feeding cleanly from behind, directional studio lamp illumination with authentic contrast. Clean geometric barcode stripes only, no readable letters, no brand logos, no watermarks.",
+    "prompt": "Candid real-world household usage perspective in bright natural morning light: realistic scene illustrating 'Corregir Orientación Girada al Imprimir Controlando Stock Interno con Códigos Chicos' (rotacion vertical horizontal control inventarios chicos etiquetas estrechas) for despacholisto.com, featuring equipment in deep navy blue with satin metallic trim, inside a bright contemporary apartment with minimalist decor, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Corregir Orientación Girada al Imprimir Controlando Stock Interno con Códigos Chicos"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Corregir Orientación Girada al Imprimir Controlando Stock Interno con Códigos Chicos** evita retrasos en paquetería, códigos ilegibles, atascos de etiquetas y gastos innecesarios por envío. En **DespachoListo.com** elaboramos esta **guía técnica y operativa sobre corregir orientación girada al imprimir controlando stock interno con códigos chicos, explicando compatibilidad real y configuración** aplicada a impresoras térmicas **Rollo, MUNBYN y KNAON**, etiquetas **4×6**, portarrollos y balanzas digitales disponibles en **Amazon Estados Unidos**."
+      "text": "Cambiar de guías de envío 4×6 a etiquetas estrechas de **2 × 1 pulgadas** o **2,25 × 1,25 pulgadas** para organizar estanterías y códigos **SKU/FNSKU** suele disparar errores de orientación girada. Como la etiqueta interna es más ancha que alta o viceversa respecto al cabezal, un perfil de impresión mal configurado imprime el código de barras cortado a lo ancho o deja la mitad del rollo en blanco."
     },
     {
       "type": "h2",
-      "text": "Claves operativas: Corregir Orientación Girada al Imprimir Controlando Stock Interno con Códigos Chicos"
+      "text": "Cómo alinear la orientación al pasar de 4×6 a etiquetas estrechas"
     },
     {
       "type": "p",
-      "text": "En un flujo de e-commerce real, aplicar correctamente esta **guía técnica y operativa sobre corregir orientación girada al imprimir controlando stock interno con códigos chicos, explicando compatibilidad real y configuración** impacta tanto en tu velocidad de empaque (minutos ahorrados por cada 100 envíos) como en la tasa de lectura a la primera por los lectores láser de USPS, UPS, FedEx, DHL y Mercado Envíos."
+      "text": "El secreto para controlar stock interno sin desperdiciar material está en crear un **perfil de tamaño personalizado** exacto en el controlador antes de imprimir. En impresoras como la **MUNBYN RealWriter 941P (300 DPI)** o la **Rollo X1038**, mide primero el ancho real del papel que pasa entre las guías y su alto entre brechas. Si tu etiqueta mide **50 mm de ancho por 25 mm de alto (2×1\")**, el ancho en el driver debe ser **50 mm** y el alto **25 mm**, manteniendo la orientación en **Vertical** si el diseño ya coincide con esa proporción, o girándolo a **Horizontal** únicamente si el PDF de tu sistema de inventario viene diseñado a lo largo."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Tipo de etiqueta interna",
+        "Medida habitual",
+        "Resolución recomendada",
+        "Orientación base en driver"
+      ],
+      "rows": [
+        [
+          "Código SKU de estantería",
+          "2 × 1 in (50 × 25 mm)",
+          "203 o 300 DPI",
+          "Vertical con ancho exacto 50 mm"
+        ],
+        [
+          "Etiqueta Amazon FNSKU",
+          "2,25 × 1,25 in (57 × 32 mm)",
+          "300 DPI (MUNBYN 941P)",
+          "Vertical / Perfil FNSKU dedicado"
+        ],
+        [
+          "Etiqueta de lote / vencimiento",
+          "1,5 × 1 in (38 × 25 mm)",
+          "300 DPI para texto fino",
+          "Vertical tras recalibración"
+        ],
+        [
+          "Guía de envío estándar",
+          "4 × 6 in (101,6 × 152,4 mm)",
+          "203 DPI (Rollo / MUNBYN)",
+          "Vertical estándar 4×6"
+        ]
+      ],
+      "caption": "Configuración de medidas y resolución para etiquetas chicas de inventario"
+    },
+    {
+      "type": "h2",
+      "text": "Pasos para alternar rollos chicos y guías sin descalibrar el equipo"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Ajusta las guías naranjas o azules al milímetro:** Desliza los topes laterales hasta rozar suavemente los bordes de la etiqueta estrecha; si quedan flojos, el código saldrá inclinado.",
+        "**Ejecuta siempre la detección automática al cambiar de rollo:** Cada vez que pases de 4×6 a etiquetas chicas, mantén presionado el botón de alimentación para que el sensor registre la nueva distancia entre brechas.",
+        "**Guarda dos impresoras virtuales en Windows o preajustes en Mac:** Nombra un perfil como «Envíos 4×6» y otro como «Stock 2×1» para no reescribir medidas ni rotación manualmente cada mañana.",
+        "**Verifica la densidad en códigos diminutos:** Reduce un punto la oscuridad en etiquetas estrechas para evitar que las barras del código **EAN/UPC** se fusionen."
+      ]
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Regla de estación de despacho antes de imprimir en lote",
-      "text": "Configura siempre el tamaño de página exacto en 4 × 6 pulgadas (101.6 × 152.4 mm), verifica que el papel térmico tenga el recubrimiento mirando hacia el cabezal y realiza una prueba de 1 etiqueta antes de mandar 50 guías seguidas."
+      "text": "Cuando gestiones inventarios en [negocios operados desde casa o departamento](/configuracion-shopify-amazon-y-couriers/formato-etiqueta-etsy-y-ebay-negocios-operados-casa-departamento-hogar/), recuerda que las etiquetas estrechas en rollo requieren un eje central estable; si usas guías 4×6 con [pilas fan-fold en alimentación recta](/configuracion-shopify-amazon-y-couriers/formato-etiqueta-etsy-y-ebay-carga-pilas-plegadas-alimentacion-recta/), puedes dejar el rollo pequeño guardado en un cajón y montarlo solo el día de conteo de stock.",
+      "title": "Alternar stock interno y envíos diarios sin enredos"
     },
     {
       "type": "h2",
-      "text": "Cómo aplica en Rollo, MUNBYN y KNAON (y costo × 100 paquetes)"
+      "text": "Integración con envíos, peso y tarifas postales"
     },
     {
-      "type": "table",
-      "caption": "Matriz técnica aplicada a Corregir Orientación Girada al Imprimir Controlando Stock Interno con Códigos Chicos",
-      "headers": [
-        "Marca y Modelo",
-        "Volumen y Conexión Celular / PC",
-        "Etiquetas Aceptadas (Rollo / Fan-Fold)",
-        "Costo / 100 Paquetes"
-      ],
-      "rows": [
-        [
-          "**Rollo ([X1040 Wireless](/resenas-impresoras-termicas-4x6/rollo-wireless-x1040-impresora-termica-wifi-airprint-resena/) / X1038 USB)**",
-          "30 a +400/día · Wi-Fi AirPrint nativo o USB estable",
-          "Ranura trasera abierta: Fan-Fold o rollos con portarrollos externo",
-          "US$ 1.50 – US$ 2.40"
-        ],
-        [
-          "**MUNBYN ([941 USB](/resenas-impresoras-termicas-4x6/munbyn-realwriter-941-itpp941-impresora-termica-usb-resena/) / [RW130B BT](/resenas-impresoras-termicas-4x6/munbyn-rw130b-bluetooth-impresora-termica-resena/) / 941P)**",
-          "10 a 150/día · Bluetooth App móvil + USB (203 / 300 DPI)",
-          "Fan-Fold y rollo externo (bandeja interna en ITPP129)",
-          "US$ 1.60 – US$ 2.50"
-        ],
-        [
-          "**KNAON ([Y812BT Bluetooth](/resenas-impresoras-termicas-4x6/knaon-y812bt-bluetooth-impresora-termica-economica-resena/))**",
-          "1 a 45/día · Bluetooth (App) + USB/USB-C económico",
-          "Fan-Fold trasero y rollo externo con soporte universal",
-          "US$ 1.60 – US$ 2.50"
-        ],
-        [
-          "**Comparativa vs Hoja Carta Inkjet/Láser**",
-          "Requiere recortar, alinear y sellar con cinta encima",
-          "Hojas 8.5×11\" + cartuchos de tinta o tóner",
-          "US$ 10.00 – US$ 18.00"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Procedimiento paso a paso: Corregir Orientación Girada al Imprimir Controlando Stock Interno con Códigos Chicos"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Revisa tu modelo de impresora, conexión y formato de etiqueta",
-          "text": "Confirma si tu equipo conecta por USB, Bluetooth (mediante app puente) o Wi-Fi AirPrint nativo, y si alimentas desde pila plegada fan-fold o desde un portarrollos externo."
-        },
-        {
-          "name": "Aplica el ajuste técnico recomendado sin forzar el hardware",
-          "text": "Implementa paso a paso esta guía técnica y operativa sobre corregir orientación girada al imprimir controlando stock interno con códigos chicos, explicando compatibilidad real y configuración, verificando escala al 100 % (sin 'Ajustar a página' si el PDF ya es 4×6\") y contraste de código de barras."
-        },
-        {
-          "name": "Valida pesaje, pegado y escaneo antes de entregar al courier",
-          "text": "Pesa el paquete sellado con Tara/Hold, pega la etiqueta térmica en zona plana (sin doblar las barras por la esquina ni cubrirlas con cinta transparente) y escanea un código de prueba con la cámara del celular."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes al etiquetar y despachar que debes evitar"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Cubrir la etiqueta térmica con cinta adhesiva:** la reacción del pegamento con el papel térmico borra el código de barras en pocos días; utiliza etiquetas impermeables y pégalas directamente limpiando el cabezal según nuestra **[guía de limpieza IPA](/calibracion-mantenimiento-y-fallas/como-limpiar-el-cabezal-de-impresora-termica-lineas-blancas/)**.",
-        "**Imprimir guías de Shopify o Mercado Libre en formato carta sin recortar:** activa siempre la salida `4×6` nativa revisando la **[guía de configuración en plataformas](/configuracion-shopify-amazon-y-couriers/configurar-etiquetas-4x6-en-shopify-amazon-y-mercado-envios/)**.",
-        "**Dejar el rollo suelto rodando sobre la mesa:** evita jalones y etiquetas torcidas utilizando pilas fan-fold o un **[portarrollos dual 2-en-1](/etiquetas-termicas-y-portarrollos/mejores-portarrollos-externos-para-rollo-munbyn-y-knaon/)**."
-      ]
+      "type": "p",
+      "text": "Etiquetar cada producto de tu inventario con códigos internos claros acelera el picking y reduce errores de armado, lo que también ayuda a mantener control estricto de dimensiones y [evitar ajustes de tarifa por peso en couriers](/configuracion-shopify-amazon-y-couriers/formato-etiqueta-etsy-y-ebay-ahorro-multas-peso-tarifas-postales/). Para conocer más ajustes avanzados de formato, visita el [hub de configuración Shopify, Amazon y couriers](/configuracion-shopify-amazon-y-couriers/)."
     },
     {
       "type": "cta",
-      "text": "¿Necesitas elegir impresora 4×6, etiquetas, portarrollos o balanza para tu tienda hoy? Pregúntale gratis a nuestro Asesor IA."
+      "text": "Revisa impresoras de 300 DPI ideales para códigos chicos y rollos de inventario compatibles en las tarjetas de Amazon de esta página, o consulta al Asesor IA del portal para definir la medida exacta de tus etiquetas."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Corregir Orientación Girada al Imprimir Controlando Stock Interno con Códigos Chicos sirve igual para Rollo, MUNBYN y KNAON?",
-      "a": "Sí. Aunque varíe la app Bluetooth o el driver USB de cada fabricante, las impresoras térmicas directas 4×6 comparten principios estándar de calibración, contraste, tamaño 101.6 × 152.4 mm y alimentación trasera sin DRM."
+      "q": "¿Una impresora 4×6 sirve también para etiquetas pequeñas de código de barras?",
+      "a": "Sí, todas las impresoras térmicas de escritorio como Rollo X1038/X1040, MUNBYN 941/941P y KNAON tienen guías ajustables que admiten desde etiquetas estrechas de aproximadamente 1,5 pulgadas hasta guías anchas de 4 pulgadas."
     },
     {
-      "q": "¿Cuántas etiquetas rinde un paquete de 500 o caja de 4,000 y cuánto cuesta cada 100 paquetes?",
-      "a": "Un paquete de 500 cubre 500 envíos (unos US$ 2.10–2.60 cada 100 paquetes) y una caja de 4,000 baja el costo a US$ 1.30–1.70 cada 100 paquetes, ahorrando hasta un 85 % frente a impresoras de tinta."
+      "q": "¿Por qué mis etiquetas de inventario salen cortadas por la mitad o giradas?",
+      "a": "Ocurre cuando cambias físicamente el rollo pero olvidas crear y seleccionar el perfil personalizado en el controlador, haciendo que la impresora intente imprimir un diseño de 4×6 sobre una etiqueta de 2 pulgadas."
     },
     {
-      "q": "¿Dónde consultar precios de equipos y accesorios relacionados en Amazon?",
-      "a": "En las tarjetas de producto integradas en esta página puedes consultar disponibilidad y precio actualizado en Amazon Estados Unidos (amazon.com) y Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "USPS Packaging & Label Placement Standards",
-      "url": "https://pe.usps.com/"
+      "q": "¿Conviene 300 DPI para etiquetas estrechas de stock interno?",
+      "a": "Para códigos de barras pequeños (FNSKU, EAN, QR densos) con texto de 6 o 7 puntos, los 300 DPI de la MUNBYN 941P ofrecen bordes mucho más definidos y lectura inmediata sin fallos."
     }
   ],
   "related": [
-    "/configuracion-shopify-amazon-y-couriers/",
-    "/configuracion-shopify-amazon-y-couriers/etiquetas-ups-fedex-dhl-respaldo-bultos-altos-apilados-orden/",
-    "/configuracion-shopify-amazon-y-couriers/etiquetas-ups-fedex-dhl-impresion-silenciosa-horarios-nocturnos-apartamento/",
-    "/configuracion-shopify-amazon-y-couriers/etiquetas-ups-fedex-dhl-optimizacion-tinta-cero-ahorro-ecologico/"
+    "/configuracion-shopify-amazon-y-couriers/ajuste-pdf-zpl-mercado-envios-importacion-latinoamerica-fuentes-multivoltaje-seguras/",
+    "/configuracion-shopify-amazon-y-couriers/formato-etiqueta-etsy-y-ebay-carga-pilas-plegadas-alimentacion-recta/",
+    "/configuracion-shopify-amazon-y-couriers/formato-etiqueta-etsy-y-ebay-ahorro-multas-peso-tarifas-postales/",
+    "/configuracion-shopify-amazon-y-couriers/formato-etiqueta-etsy-y-ebay-negocios-operados-casa-departamento-hogar/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/rotacion-vertical-horizontal-control-inventarios-chicos-etiquetas-estrechas.webp"
 }

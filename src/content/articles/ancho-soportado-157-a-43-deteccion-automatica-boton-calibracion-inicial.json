@@ -4,141 +4,122 @@
   "path": "/resolucion-dpi-codigos-de-barras-y-formatos/ancho-soportado-157-a-43-deteccion-automatica-boton-calibracion-inicial/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "ancho soportado 157 a 43 deteccion automatica boton calibracion inicial",
   "title": "Tamaños de Ancho Soportados (1.57\" a 4.3\") Ejecutando Calibración Rápida con Botón Feed",
-  "seoTitle": "Tamaños de Ancho Soportados (1.57\" a 4.3\") Ejecutando Calibración Rápida con Botón Feed | DespachoListo.com",
-  "metaDescription": "Guía operativa sobre Tamaños de Ancho Soportados (1.57\" a 4.3\") Ejecutando Calibración Rápida con Botón Feed. Pasos prácticos para Rollo, MUNBYN, KNAON, etiquetas 4×6, balanzas y despacho e-commerce.",
-  "excerpt": "Tutorial práctico sobre Tamaños de Ancho Soportados (1.57\" a 4.3\") Ejecutando Calibración Rápida con Botón Feed: guía técnica y operativa sobre tamaños de ancho soportados (1.57\" a 4.3\") ejecutando calibración rápida con botón feed, explicando compatibilidad real y configuración.",
-  "quickAnswer": "Para aplicar correctamente Tamaños de Ancho Soportados (1.57\" a 4.3\") Ejecutando Calibración Rápida con Botón Feed, verifica tu formato de salida exacto (4×6 pulgadas / 100×150 mm), elige el método de conexión adecuado (USB, Bluetooth o Wi-Fi AirPrint) y utiliza etiquetas fan-fold o en rollo sin DRM. Esta guía técnica y operativa sobre tamaños de ancho soportados (1.57\" a 4.3\") ejecutando calibración rápida con botón feed, explicando compatibilidad real y configuración optimiza Rollo, MUNBYN y KNAON bajando el costo por cada 100 envíos a ~US$ 1.80.",
-  "readingMinutes": 6,
+  "seoTitle": "Tamaños de Ancho Soportados (1.57\" a 4.3\") Ejecutando Calibración Rápida con Botón Feed | despacholisto.com",
+  "metaDescription": "Calibra formatos de 1.57\" a 4.3\" con el botón Feed en Rollo, MUNBYN y KNAON. Evita etiquetas en blanco y cortes desalineados desde el primer uso.",
+  "excerpt": "Aprende a ejecutar la calibración inicial con el botón Feed en impresoras de 1.57\" a 4.3\" para que el sensor detecte el tamaño exacto y evite desperdiciar etiquetas.",
+  "quickAnswer": "Para calibrar cualquier etiqueta entre **1.57\" y 4.3\"** (**40 a 110 mm**), ajusta las guías laterales sin doblar el papel, cierra la tapa y mantén presionado el **botón Feed** unos **3 segundos** hasta oír un pitido. El sensor óptico medirá automáticamente el espacio entre etiquetas y alineará el cabezal sin desperdiciar insumos.",
+  "readingMinutes": 5,
   "image": {
-    "prompt": "Realistic editorial e-commerce fulfillment photography, Wide editorial interior view of a bright home office or boutique fulfillment corner: macro studio photograph of high-contrast barcode stripes printed cleanly on a matte thermal label, on a dark slate desk mat next to a smartphone, laptop and neatly sealed parcels, warm golden-hour afternoon sunlight streaming into a modern studio. Clean geometric barcode stripes only, no readable letters, no brand logos, no watermarks.",
+    "prompt": "High-angle 45-degree workbench/tabletop perspective on 28mm lens: realistic scene illustrating 'Tamaños de Ancho Soportados (1.57\" a 4.3\") Ejecutando Calibración Rápida con Botón Feed' (ancho soportado 157 a 43 deteccion automatica boton calibracion inicial) for despacholisto.com, featuring equipment in sleek titanium silver with carbon-gray texture, on a clean stone countertop with neatly arranged accessories, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Tamaños de Ancho Soportados (1.57\" a 4.3\") Ejecutando Calibración Rápida con Botón Feed"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Dominar **Tamaños de Ancho Soportados (1.57\" a 4.3\") Ejecutando Calibración Rápida con Botón Feed** evita retrasos en paquetería, códigos ilegibles, atascos de etiquetas y gastos innecesarios por envío. En **DespachoListo.com** elaboramos esta **guía técnica y operativa sobre tamaños de ancho soportados (1.57\" a 4.3\") ejecutando calibración rápida con botón feed, explicando compatibilidad real y configuración** aplicada a impresoras térmicas **Rollo, MUNBYN y KNAON**, etiquetas **4×6**, portarrollos y balanzas digitales disponibles en **Amazon Estados Unidos**."
+      "text": "Cada vez que cambias de una guía postal **4 × 6** a una etiqueta de producto de **2 × 1 pulgadas** y la impresora escupe tres etiquetas en blanco o imprime el texto partido entre dos adhesivos, el culpable no es el archivo: falta recalibrar el sensor óptico. Usar correctamente el **botón Feed** en impresoras con soporte de **1.57\" a 4.3\"** resuelve el problema en cinco segundos sin desperdiciar material."
     },
     {
       "type": "h2",
-      "text": "Claves operativas: Tamaños de Ancho Soportados (1.57\" a 4.3\") Ejecutando Calibración Rápida con Botón Feed"
+      "text": "Cómo funciona el sensor de brecha entre 1.57\" y 4.3\""
     },
     {
       "type": "p",
-      "text": "En un flujo de e-commerce real, aplicar correctamente esta **guía técnica y operativa sobre tamaños de ancho soportados (1.57\" a 4.3\") ejecutando calibración rápida con botón feed, explicando compatibilidad real y configuración** impacta tanto en tu velocidad de empaque (minutos ahorrados por cada 100 envíos) como en la tasa de lectura a la primera por los lectores láser de USPS, UPS, FedEx, DHL y Mercado Envíos."
+      "text": "Equipos como **Rollo X1038**, **Rollo X1040**, **MUNBYN ITPP941** y **KNAON** integran un sensor fotoeléctrico que mide la diferencia de opacidad entre la etiqueta adhesiva y el espacio translúcido (*gap*) o marca negra del reverso. Al trabajar en un espectro tan amplio —desde **40 mm** hasta **110 mm** de ancho y distintos largos—, la impresora necesita registrar la distancia exacta de avance de cada lote nuevo, especialmente si alternas entre rollo interno y [ranura posterior con etiquetas fan-fold](/resolucion-dpi-codigos-de-barras-y-formatos/equilibrio-velocidad-contraste-bandeja-interna-frente-ranura-posterior/)."
     },
     {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Regla de estación de despacho antes de imprimir en lote",
-      "text": "Configura siempre el tamaño de página exacto en 4 × 6 pulgadas (101.6 × 152.4 mm), verifica que el papel térmico tenga el recubrimiento mirando hacia el cabezal y realiza una prueba de 1 etiqueta antes de mandar 50 guías seguidas."
-    },
-    {
-      "type": "h2",
-      "text": "Cómo aplica en Rollo, MUNBYN y KNAON (y costo × 100 paquetes)"
+      "type": "p",
+      "text": "Una vez fijada la medida, puedes afinar la nitidez térmica siguiendo las pautas de [oscuridad en redes domésticas de 2.4 y 5 GHz](/resolucion-dpi-codigos-de-barras-y-formatos/nivel-oscuridad-density-darkness-redes-domesticas-doble-banda-router/) o revisar nuestro [hub de resolución DPI y formatos](/resolucion-dpi-codigos-de-barras-y-formatos/)."
     },
     {
       "type": "table",
-      "caption": "Matriz técnica aplicada a Tamaños de Ancho Soportados (1.57\" a 4.3\") Ejecutando Calibración Rápida con Botón Feed",
       "headers": [
-        "Marca y Modelo",
-        "Volumen y Conexión Celular / PC",
-        "Etiquetas Aceptadas (Rollo / Fan-Fold)",
-        "Costo / 100 Paquetes"
+        "Marca / Serie",
+        "Pulsación para calibrar papel",
+        "Señal de calibración completada"
       ],
       "rows": [
         [
-          "**Rollo ([X1040 Wireless](/resenas-impresoras-termicas-4x6/rollo-wireless-x1040-impresora-termica-wifi-airprint-resena/) / X1038 USB)**",
-          "30 a +400/día · Wi-Fi AirPrint nativo o USB estable",
-          "Ranura trasera abierta: Fan-Fold o rollos con portarrollos externo",
-          "US$ 1.50 – US$ 2.40"
+          "Rollo (X1038 / X1040)",
+          "Mantener Feed hasta escuchar 1 pitido (aprox. 3 s)",
+          "Avanza 1–2 etiquetas y se detiene en el corte exacto"
         ],
         [
-          "**MUNBYN ([941 USB](/resenas-impresoras-termicas-4x6/munbyn-realwriter-941-itpp941-impresora-termica-usb-resena/) / [RW130B BT](/resenas-impresoras-termicas-4x6/munbyn-rw130b-bluetooth-impresora-termica-resena/) / 941P)**",
-          "10 a 150/día · Bluetooth App móvil + USB (203 / 300 DPI)",
-          "Fan-Fold y rollo externo (bandeja interna en ITPP129)",
-          "US$ 1.60 – US$ 2.50"
+          "MUNBYN (941 / 402B / 401AP)",
+          "Mantener Feed hasta 1–2 pitidos según modelo",
+          "Luz azul/verde fija y borde alineado en la cuchilla"
         ],
         [
-          "**KNAON ([Y812BT Bluetooth](/resenas-impresoras-termicas-4x6/knaon-y812bt-bluetooth-impresora-termica-economica-resena/))**",
-          "1 a 45/día · Bluetooth (App) + USB/USB-C económico",
-          "Fan-Fold trasero y rollo externo con soporte universal",
-          "US$ 1.60 – US$ 2.50"
-        ],
-        [
-          "**Comparativa vs Hoja Carta Inkjet/Láser**",
-          "Requiere recortar, alinear y sellar con cinta encima",
-          "Hojas 8.5×11\" + cartuchos de tinta o tóner",
-          "US$ 10.00 – US$ 18.00"
+          "KNAON Bluetooth / USB",
+          "Mantener Feed ~3 segundos con tapa cerrada",
+          "Retrocede y posiciona el inicio de la siguiente etiqueta"
         ]
-      ]
+      ],
+      "caption": "Comportamiento habitual del botón Feed en impresoras térmicas 4×6"
     },
     {
       "type": "h2",
-      "text": "Procedimiento paso a paso: Tamaños de Ancho Soportados (1.57\" a 4.3\") Ejecutando Calibración Rápida con Botón Feed"
+      "text": "Secuencia exacta de calibración inicial con el botón Feed"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Revisa tu modelo de impresora, conexión y formato de etiqueta",
-          "text": "Confirma si tu equipo conecta por USB, Bluetooth (mediante app puente) o Wi-Fi AirPrint nativo, y si alimentas desde pila plegada fan-fold o desde un portarrollos externo."
+          "name": "Carga el rollo o fan-fold y ajusta las guías laterales",
+          "text": "Asegúrate de que las guías verdes o grises toquen suavemente los bordes de la etiqueta (**1.57\"** a **4.3\"**) sin curvar el papel."
         },
         {
-          "name": "Aplica el ajuste técnico recomendado sin forzar el hardware",
-          "text": "Implementa paso a paso esta guía técnica y operativa sobre tamaños de ancho soportados (1.57\" a 4.3\") ejecutando calibración rápida con botón feed, explicando compatibilidad real y configuración, verificando escala al 100 % (sin 'Ajustar a página' si el PDF ya es 4×6\") y contraste de código de barras."
+          "name": "Cierra la tapa y verifica el LED de estado",
+          "text": "Espera a que la luz indicadora quede fija; si parpadea en rojo, revisa que la cara térmica imprimible mire hacia arriba."
         },
         {
-          "name": "Valida pesaje, pegado y escaneo antes de entregar al courier",
-          "text": "Pesa el paquete sellado con Tara/Hold, pega la etiqueta térmica en zona plana (sin doblar las barras por la esquina ni cubrirlas con cinta transparente) y escanea un código de prueba con la cámara del celular."
+          "name": "Presiona y sostén el botón Feed durante 3 segundos",
+          "text": "Suelta en cuanto escuches el pitido o veas avanzar el papel: la impresora medirá el largo y se detendrá justo en la línea de rasgado."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes al etiquetar y despachar que debes evitar"
+      "text": "Errores comunes al calibrar y cómo evitar desvíos posteriores"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Cubrir la etiqueta térmica con cinta adhesiva:** la reacción del pegamento con el papel térmico borra el código de barras en pocos días; utiliza etiquetas impermeables y pégalas directamente limpiando el cabezal según nuestra **[guía de limpieza IPA](/calibracion-mantenimiento-y-fallas/como-limpiar-el-cabezal-de-impresora-termica-lineas-blancas/)**.",
-        "**Imprimir guías de Shopify o Mercado Libre en formato carta sin recortar:** activa siempre la salida `4×6` nativa revisando la **[guía de configuración en plataformas](/configuracion-shopify-amazon-y-couriers/configurar-etiquetas-4x6-en-shopify-amazon-y-mercado-envios/)**.",
-        "**Dejar el rollo suelto rodando sobre la mesa:** evita jalones y etiquetas torcidas utilizando pilas fan-fold o un **[portarrollos dual 2-en-1](/etiquetas-termicas-y-portarrollos/mejores-portarrollos-externos-para-rollo-munbyn-y-knaon/)**."
-      ]
+      "type": "p",
+      "text": "Si tras calibrar notas que la impresora sigue desviando el papel o salta etiquetas al imprimir grandes cantidades como en [cajas de cuatro mil unidades](/resolucion-dpi-codigos-de-barras-y-formatos/equilibrio-velocidad-contraste-volumen-cajas-cuatro-mil-mayorista/), revisa que no haya restos de adhesivo sobre el rodillo de goma o el sensor óptico. Una limpieza rápida siguiendo la guía de [residuos de pegamento y desvío de rodillo](/resolucion-dpi-codigos-de-barras-y-formatos/equilibrio-velocidad-contraste-limpieza-residuos-pegamento-desvio-rodillo/) devuelve la precisión milimétrica al instante."
+    },
+    {
+      "type": "callout",
+      "variant": "etiqueta",
+      "text": "Ejecuta la calibración con el botón Feed cada vez que cambies de proveedor de etiquetas o pases de etiquetas de código de barras pequeñas a guías 4×6, aunque el rollo parezca idéntico.",
+      "title": "Regla de oro al cambiar de lote"
     },
     {
       "type": "cta",
-      "text": "¿Necesitas elegir impresora 4×6, etiquetas, portarrollos o balanza para tu tienda hoy? Pregúntale gratis a nuestro Asesor IA."
+      "text": "Consulta las impresoras térmicas con detección automática de etiquetas en las tarjetas de Amazon de esta página, o pide asistencia al Asesor IA de despacholisto.com si tu equipo no reconoce un formato específico."
     }
   ],
   "faqs": [
     {
-      "q": "¿Esta guía de Tamaños de Ancho Soportados (1.57\" a 4.3\") Ejecutando Calibración Rápida con Botón Feed sirve igual para Rollo, MUNBYN y KNAON?",
-      "a": "Sí. Aunque varíe la app Bluetooth o el driver USB de cada fabricante, las impresoras térmicas directas 4×6 comparten principios estándar de calibración, contraste, tamaño 101.6 × 152.4 mm y alimentación trasera sin DRM."
+      "q": "¿Solo debo calibrar con el botón Feed la primera vez que enciendo la impresora?",
+      "a": "No, cada vez que cambies el tamaño de la etiqueta, el proveedor del papel o pases de rollo a fan-fold, conviene repetir la pulsación de 3 segundos en el botón Feed para que el sensor registre la nueva opacidad y longitud."
     },
     {
-      "q": "¿Cuántas etiquetas rinde un paquete de 500 o caja de 4,000 y cuánto cuesta cada 100 paquetes?",
-      "a": "Un paquete de 500 cubre 500 envíos (unos US$ 2.10–2.60 cada 100 paquetes) y una caja de 4,000 baja el costo a US$ 1.30–1.70 cada 100 paquetes, ahorrando hasta un 85 % frente a impresoras de tinta."
+      "q": "¿Por qué mi impresora sigue sacando etiquetas en blanco después de presionar Feed?",
+      "a": "Generalmente indica que las guías laterales están demasiado sueltas o muy apretadas, que el sensor óptico tiene polvo o que la etiqueta es continua sin espacio (gap) entre piezas."
     },
     {
-      "q": "¿Dónde consultar precios de equipos y accesorios relacionados en Amazon?",
-      "a": "En las tarjetas de producto integradas en esta página puedes consultar disponibilidad y precio actualizado en Amazon Estados Unidos (amazon.com) y Amazon España (amazon.es)."
-    }
-  ],
-  "sources": [
-    {
-      "label": "USPS Packaging & Label Placement Standards",
-      "url": "https://pe.usps.com/"
+      "q": "¿Puedo calibrar la impresora sin tenerla conectada a la computadora?",
+      "a": "Sí, tanto Rollo como MUNBYN y KNAON realizan la calibración automática de forma autónoma mediante el botón físico Feed, sin necesidad de estar conectadas a la PC en ese momento."
     }
   ],
   "related": [
-    "/resolucion-dpi-codigos-de-barras-y-formatos/",
-    "/resolucion-dpi-codigos-de-barras-y-formatos/formatos-3x2-y-2x3-inventario-control-inventarios-chicos-etiquetas-estrechas/",
-    "/resolucion-dpi-codigos-de-barras-y-formatos/formatos-3x2-y-2x3-inventario-ventajas-impresion-portatil-ferias-locales/",
-    "/resolucion-dpi-codigos-de-barras-y-formatos/formatos-3x2-y-2x3-inventario-proteccion-electrica-regletas-voltaje-estable/"
+    "/resolucion-dpi-codigos-de-barras-y-formatos/nivel-oscuridad-density-darkness-redes-domesticas-doble-banda-router/",
+    "/resolucion-dpi-codigos-de-barras-y-formatos/equilibrio-velocidad-contraste-bandeja-interna-frente-ranura-posterior/",
+    "/resolucion-dpi-codigos-de-barras-y-formatos/equilibrio-velocidad-contraste-limpieza-residuos-pegamento-desvio-rodillo/",
+    "/resolucion-dpi-codigos-de-barras-y-formatos/equilibrio-velocidad-contraste-volumen-cajas-cuatro-mil-mayorista/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/ancho-soportado-157-a-43-deteccion-automatica-boton-calibracion-inicial.webp"
 }
