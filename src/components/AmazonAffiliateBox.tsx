@@ -146,6 +146,10 @@ export default function AmazonAffiliateBox({
         aria-label="Recomendación destacada de impresora térmica 4x6 o equipo de despacho en Amazon"
         className="my-8 rounded-3xl border-2 border-[#ea580c]/45 bg-gradient-to-br from-[#f8fafc] via-white to-[#ffedd5]/65 p-5 sm:p-7 shadow-[0_20px_50px_-28px_rgba(234,88,12,0.35)]"
       >
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-[#0f172a] px-3 py-1 text-xs font-extrabold text-amber-300">
+            {primaryProduct.badge}
+          </span>
           <RegionSwitch />
         </div>
 
@@ -257,6 +261,18 @@ export default function AmazonAffiliateBox({
           <RegionSwitch />
         </div>
 
+        <div className="mt-5 grid gap-4 md:grid-cols-2">
+          {contenders.map((item, idx) => {
+            const url = buildAmazonUrl(item, region);
+            return (
+              <div
+                key={item.id + idx}
+                className="flex flex-col justify-between rounded-2xl bg-white p-4 text-slate-900 shadow"
+              >
+                <div>
+                  <span className="inline-flex items-center rounded-full bg-amber-100 px-2.5 py-0.5 text-[11px] font-extrabold text-amber-900">
+                    {item.badge}
+                  </span>
                   <h4 className="mt-2.5 font-display text-lg font-extrabold leading-snug">
                     {item.title}
                   </h4>
@@ -427,6 +443,18 @@ export default function AmazonAffiliateBox({
         <RegionSwitch />
       </div>
 
+      <div className="mt-6 grid gap-5 md:grid-cols-3">
+        {products.slice(0, 3).map((prod, idx) => {
+          const url = buildAmazonUrl(prod, region);
+          return (
+            <div
+              key={prod.id + idx}
+              className="flex flex-col justify-between rounded-2xl bg-white p-5 text-slate-900 shadow-lg"
+            >
+              <div>
+                <span className="inline-flex items-center rounded-full bg-amber-100 px-2.5 py-0.5 text-[11px] font-extrabold text-amber-900">
+                  {prod.badge}
+                </span>
                 <h3 className="mt-3 font-display text-lg font-extrabold leading-snug text-slate-900">
                   {prod.title}
                 </h3>

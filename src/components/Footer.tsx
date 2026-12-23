@@ -50,7 +50,13 @@ export default function Footer() {
           <div className="mt-6 rounded-2xl border border-white/10 bg-white/[0.04] p-4 text-xs text-white/70">
             <p className="font-bold text-white">Titular y Contacto Oficial:</p>
             <p className="mt-1">
-              <strong>{LEGAL_OWNER}</strong> · Domiciliado en {LEGAL_LOCATION}
+              <Link
+                href="/carlos-eden-lingan-borja/"
+                className="font-bold text-white hover:text-fxlime hover:underline"
+              >
+                {LEGAL_OWNER}
+              </Link>{" "}
+              · Domiciliado en {LEGAL_LOCATION}
             </p>
             <p className="mt-0.5">
               Email:{" "}
@@ -116,12 +122,26 @@ export default function Footer() {
       </div>
 
       <div className="mt-8 border-t border-white/10">
-        <div className="wrap flex flex-col gap-3 py-6 text-xs text-white/55 md:flex-row md:items-center md:justify-between">
-          <p>
-            © 2026 despacholisto.com · {LEGAL_OWNER} ({LEGAL_LOCATION}) ·{" "}
-            {LEGAL_EMAIL}
-          </p>
+        <div className="wrap flex flex-col gap-3 py-6 text-xs text-white/65 md:flex-row md:items-center md:justify-between">
+          <div className="space-y-1">
+            <p className="text-white/85">
+              Esta web es Propiedad de{" "}
+              <Link
+                href="/carlos-eden-lingan-borja/"
+                className="font-bold text-fxlime underline decoration-fxlime/40 underline-offset-4 hover:text-white"
+              >
+                CARLOS EDEN LINGAN BORJA
+              </Link>
+              .
+            </p>
+            <p className="text-white/55">
+              © 2026 despacholisto.com · {LEGAL_LOCATION} · {LEGAL_EMAIL}
+            </p>
+          </div>
           <nav className="flex flex-wrap gap-x-5 gap-y-2" aria-label="Legal">
+            <Link href="/carlos-eden-lingan-borja/" className="hover:text-white">
+              Titularidad
+            </Link>
             <Link href="/sobre-nosotros/" className="hover:text-white">
               Sobre nosotros
             </Link>
